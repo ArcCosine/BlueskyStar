@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "date": "2026-12-28",
+    "generatedAt": "2026-12-28T06:00:00+09:00",
+    "windowStart": "2026-12-27T06:00:00+09:00",
+    "windowEnd": "2026-12-28T06:00:00+09:00",
+    "region": "ja",
+    "isSampleData": true,
+    "sourceFeeds": [
+      "app.bsky.feed.searchPosts (sort=top, lang=ja)",
+      "Japanese Cluster Popular (feed)",
+      "Tech & Indie Dev JP (feed)"
+    ],
+    "scoreFormula": "like × 1.0 + repost × 2.0 + reply × 1.5 + quote × 2.5",
+    "exclusions": {
+      "totalScanned": 1318,
+      "excludedByLabel": 9,
+      "excludedByLang": 148,
+      "excludedByDuplicate": 44,
+      "excludedByOptOut": 1
+    }
+  },
+  "posts": [
+    {
+      "rank": 1,
+      "previousRank": null,
+      "uri": "at://did:plc:9z1x3c5v7b9n2m4k6j8h0g2f/app.bsky.feed.post/3lfa5m9c3v01a",
+      "cid": "bafyreic9e7g5i3k1m9o7q5s3u1w9y7a5c3e1g9i7k5m3o1q9s7u5w3y0a1",
+      "url": "https://bsky.app/profile/nakamura-memo.bsky.social/post/3lfa5m9c3v01a",
+      "author": {
+        "did": "did:plc:9z1x3c5v7b9n2m4k6j8h0g2f",
+        "handle": "nakamura-memo.bsky.social",
+        "displayName": "中村あおい",
+        "initials": "中",
+        "avatarTone": "bg-slate-600 text-white"
+      },
+      "text": "年末に買い出しへ行く前に冷蔵庫の中身をメモするようになったら、毎年余っていたかまぼこが今年ついにちょうど食べきれそう。",
+      "createdAt": "2026-12-27T19:30:00+09:00",
+      "indexedAt": "2026-12-27T19:30:06+09:00",
+      "langs": ["ja"],
+      "category": "くらし",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": { "likeCount": 3480, "repostCount": 620, "replyCount": 164, "quoteCount": 38 },
+      "score": 5061
+    },
+    {
+      "rank": 2,
+      "previousRank": null,
+      "uri": "at://did:plc:8q4w2e6r9t1y5u3i7o0p2a4s/app.bsky.feed.post/3lfa7z1v9m02b",
+      "cid": "bafyreia2c4e6g8i0k2m4o6q8s0u2w4y6a8c0e2g4i6k8m0o2q4s6u8w0b2",
+      "url": "https://bsky.app/profile/mugi-tabby.bsky.social/post/3lfa7z1v9m02b",
+      "author": {
+        "did": "did:plc:8q4w2e6r9t1y5u3i7o0p2a4s",
+        "handle": "mugi-tabby.bsky.social",
+        "displayName": "むぎの飼い主",
+        "initials": "む",
+        "avatarTone": "bg-amber-900 text-white"
+      },
+      "text": "ストーブを消した直後、まだ温かいフローリングの一点を寸分の狂いもなく陣取る猫の熱感知センサー。",
+      "createdAt": "2026-12-27T17:10:00+09:00",
+      "indexedAt": "2026-12-27T17:10:04+09:00",
+      "langs": ["ja"],
+      "category": "日常",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": { "likeCount": 2980, "repostCount": 512, "replyCount": 136, "quoteCount": 30 },
+      "score": 4283,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/sleeping_cat_sunbeam_1798649306533.jpg",
+        "alt": "冬の日差しが差し込む窓際のリネンクッションで丸くなって眠るキジトラ猫",
+        "aspectRatio": "4/3"
+      }
+    },
+    {
+      "rank": 3,
+      "previousRank": null,
+      "uri": "at://did:plc:8j0k2l4z6x8c0v2b4n6m8q0w/app.bsky.feed.post/3lfa8e3y6v03c",
+      "cid": "bafyreii7k9m1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c3e0c3",
+      "url": "https://bsky.app/profile/design-grid.bsky.social/post/3lfa8e3y6v03c",
+      "author": {
+        "did": "did:plc:8j0k2l4z6x8c0v2b4n6m8q0w",
+        "handle": "design-grid.bsky.social",
+        "displayName": "水谷 怜",
+        "initials": "水",
+        "avatarTone": "bg-teal-900 text-white"
+      },
+      "text": "小さな個人サイトこそ「見せること」を減らすと驚くほど静かで居心地がよくなる。余白と罫線だけで組むリストが好き。",
+      "createdAt": "2026-12-27T14:52:00+09:00",
+      "indexedAt": "2026-12-27T14:52:07+09:00",
+      "langs": ["ja"],
+      "category": "技術",
+      "sourceFeed": "Tech & Indie Dev JP",
+      "labels": [],
+      "metrics": { "likeCount": 2110, "repostCount": 496, "replyCount": 62, "quoteCount": 36 },
+      "score": 3285
+    },
+    {
+      "rank": 4,
+      "previousRank": null,
+      "uri": "at://did:plc:5g7h9j1k3l5z7x9c1v3b5n7m/app.bsky.feed.post/3lfa6c1w4t04d",
+      "cid": "bafyreik9m1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c3e5g0d4",
+      "url": "https://bsky.app/profile/hokkaido-photo.bsky.social/post/3lfa6c1w4t04d",
+      "author": {
+        "did": "did:plc:5g7h9j1k3l5z7x9c1v3b5n7m",
+        "handle": "hokkaido-photo.bsky.social",
+        "displayName": "小樽フィルム",
+        "initials": "小",
+        "avatarTone": "bg-slate-800 text-white"
+      },
+      "text": "雪が降り出す直前の空は少しだけ紫がかっていて、街灯がつく前の15分間が撮りどき。",
+      "createdAt": "2026-12-27T11:25:00+09:00",
+      "indexedAt": "2026-12-27T11:25:09+09:00",
+      "langs": ["ja"],
+      "category": "写真",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": { "likeCount": 1680, "repostCount": 292, "replyCount": 46, "quoteCount": 16 },
+      "score": 2373
+    },
+    {
+      "rank": 5,
+      "previousRank": null,
+      "uri": "at://did:plc:2c4v6b8n0m2q4w6e8r0t2y4u/app.bsky.feed.post/3lfa4a9u2r05e",
+      "cid": "bafyreim1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c3e5g7i0e5",
+      "url": "https://bsky.app/profile/cf-worker-memo.bsky.social/post/3lfa4a9u2r05e",
+      "author": {
+        "did": "did:plc:2c4v6b8n0m2q4w6e8r0t2y4u",
+        "handle": "cf-worker-memo.bsky.social",
+        "displayName": "エッジメモ",
+        "initials": "エ",
+        "avatarTone": "bg-sky-800 text-white"
+      },
+      "text": "静的JSONをCloudflare Pagesに置く構成、キャッシュの効きと障害耐性が本当に優秀。個人開発で眠れない夜がなくなる。",
+      "createdAt": "2026-12-27T09:12:00+09:00",
+      "indexedAt": "2026-12-27T09:12:04+09:00",
+      "langs": ["ja"],
+      "category": "技術",
+      "sourceFeed": "Tech & Indie Dev JP",
+      "labels": [],
+      "metrics": { "likeCount": 1340, "repostCount": 318, "replyCount": 28, "quoteCount": 20 },
+      "score": 2068
+    }
+  ]
+}

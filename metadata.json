@@ -1,0 +1,6 @@
+{
+  "name": "BskyStar",
+  "description": "日本語圏のBluesky人気ポストを1日1回集計したranking.jsonを表示・検証するプロトタイプ",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

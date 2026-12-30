@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "date": "2026-12",
+    "generatedAt": "2026-12-30T06:00:00+09:00",
+    "windowStart": "2026-12-01T00:00:00+09:00",
+    "windowEnd": "2026-12-30T06:00:00+09:00",
+    "region": "ja",
+    "isSampleData": true,
+    "sourceFeeds": [
+      "app.bsky.feed.searchPosts (sort=top, lang=ja)",
+      "Japanese Cluster Popular (feed)",
+      "Tech & Indie Dev JP (feed)"
+    ],
+    "scoreFormula": "like × 1.0",
+    "exclusions": {
+      "totalScanned": 38400,
+      "excludedByLabel": 312,
+      "excludedByLang": 4620,
+      "excludedByDuplicate": 1480,
+      "excludedByOptOut": 9
+    }
+  },
+  "posts": [
+    {
+      "rank": 1,
+      "previousRank": 1,
+      "uri": "at://did:plc:8q4w2e6r9t1y5u3i7o0p2a4s/app.bsky.feed.post/3lfd7z1v9m44c",
+      "cid": "bafyreia2c4e6g8i0k2m4o6q8s0u2w4y6a8c0e2g4i6k8m0o2q4s6u8w0y2",
+      "url": "https://bsky.app/profile/mugi-tabby.bsky.social/post/3lfd7z1v9m44c",
+      "author": {
+        "did": "did:plc:8q4w2e6r9t1y5u3i7o0p2a4s",
+        "handle": "mugi-tabby.bsky.social",
+        "displayName": "むぎの飼い主",
+        "initials": "む",
+        "avatarTone": "bg-amber-900 text-white"
+      },
+      "text": "ストーブを消した直後、まだ温かいフローリングの一点を寸分の狂いもなく陣取る猫の熱感知センサー。",
+      "createdAt": "2026-12-12T18:20:00+09:00",
+      "indexedAt": "2026-12-12T18:20:09+09:00",
+      "langs": ["ja"],
+      "category": "日常",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": { "likeCount": 38420, "repostCount": 9120, "replyCount": 1240, "quoteCount": 780 },
+      "score": 38420,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/sleeping_cat_sunbeam_1798649306533.jpg",
+        "alt": "冬の日差しが差し込む窓際のリネンクッションで丸くなって眠るキジトラ猫",
+        "aspectRatio": "4/3"
+      }
+    },
+    {
+      "rank": 2,
+      "previousRank": 4,
+      "uri": "at://did:plc:3m9p2r7t5v1x8z4c6b0n2k5q/app.bsky.feed.post/3lfd8q7p2w11b",
+      "cid": "bafyreig5x2n4k7p9q1r3s5t7u9v2w4x6y8z0a1b3c5d7e9f1g3h5j7k9m2",
+      "url": "https://bsky.app/profile/haru-walk.bsky.social/post/3lfd8q7p2w11b",
+      "author": {
+        "did": "did:plc:3m9p2r7t5v1x8z4c6b0n2k5q",
+        "handle": "haru-walk.bsky.social",
+        "displayName": "はるか｜町家と光",
+        "initials": "は",
+        "avatarTone": "bg-stone-700 text-white"
+      },
+      "text": "冬の京都は日が落ちるのが早い分、午後4時半ごろの薄い青と町家の電球色が混ざる時間がいちばん美しい。",
+      "createdAt": "2026-12-08T16:45:00+09:00",
+      "indexedAt": "2026-12-08T16:45:08+09:00",
+      "langs": ["ja"],
+      "category": "写真",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": { "likeCount": 31850, "repostCount": 7840, "replyCount": 680, "quoteCount": 512 },
+      "score": 31850,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/kyoto_winter_street_1798649307447.jpg",
+        "alt": "雨上がりの朝の京都の町家通り。提灯の暖かい灯りが濡れた石畳に反射している",
+        "aspectRatio": "4/3",
+        "imageCount": 4
+      }
+    },
+    {
+      "rank": 3,
+      "previousRank": null,
+      "uri": "at://did:plc:5d8f1g3h7j2k9l4z6x0c2v4b/app.bsky.feed.post/3lfd6p4n8k22d",
+      "cid": "bafyreib1d3f5h7j9l1n3p5r7t9v1x3z5b7d9f1h3j5l7n9p1r3t5v7x9z1",
+      "url": "https://bsky.app/profile/sato-dev.bsky.social/post/3lfd6p4n8k22d",
+      "author": {
+        "did": "did:plc:5d8f1g3h7j2k9l4z6x0c2v4b",
+        "handle": "sato-dev.bsky.social",
+        "displayName": "佐藤 悠真",
+        "initials": "佐",
+        "avatarTone": "bg-[#0B5FD9] text-white"
+      },
+      "text": "個人開発のランキングサイト、DBを頑張って立てる前に「1日1回GitHub Actionsで静的JSONを作ってCloudflare Pagesに置く」だけで9割の要件が月額0円で完結する。運用が楽だと長く続く。",
+      "createdAt": "2026-12-19T12:30:00+09:00",
+      "indexedAt": "2026-12-19T12:30:11+09:00",
+      "langs": ["ja"],
+      "category": "技術",
+      "sourceFeed": "Tech & Indie Dev JP",
+      "labels": [],
+      "metrics": { "likeCount": 27640, "repostCount": 8240, "replyCount": 710, "quoteCount": 920 },
+      "score": 27640,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/minimal_developer_desk_1798649306637.jpg",
+        "alt": "窓際の木製デスクに置かれたノートPCとクリーム色のメカニカルキーボード、ノートと万年筆",
+        "aspectRatio": "4/3",
+        "imageCount": 3
+      }
+    },
+    {
+      "rank": 4,
+      "previousRank": 2,
+      "uri": "at://did:plc:7k2x9m4q1p8w3v5n6t0r2j4l/app.bsky.feed.post/3lfd9m2k8x02a",
+      "cid": "bafyreihdwdcefgh4dqkjv67uzcmw7ojee6xedzdetojuzjevtenxquvyku",
+      "url": "https://bsky.app/profile/kuroda-coffee.bsky.social/post/3lfd9m2k8x02a",
+      "author": {
+        "did": "did:plc:7k2x9m4q1p8w3v5n6t0r2j4l",
+        "handle": "kuroda-coffee.bsky.social",
+        "displayName": "黒田 健太",
+        "initials": "黒",
+        "avatarTone": "bg-slate-800 text-white"
+      },
+      "text": "年末の午前7時、まだ誰もいない近所の喫茶店で深煎りのハンドドリップを待つ時間が一年でいちばん好き。スマホを鞄にしまったまま文庫本を30ページだけ読めたので、今年はもう勝ちでいいと思う。",
+      "createdAt": "2026-12-21T07:14:00+09:00",
+      "indexedAt": "2026-12-21T07:14:12+09:00",
+      "langs": ["ja"],
+      "category": "くらし",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": { "likeCount": 24180, "repostCount": 5120, "replyCount": 620, "quoteCount": 340 },
+      "score": 24180,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/tokyo_morning_coffee_1798649307835.jpg",
+        "alt": "朝の光が差し込む木のテーブルに置かれた陶器のコーヒーカップと開いた単行本",
+        "aspectRatio": "16/9"
+      }
+    },
+    {
+      "rank": 5,
+      "previousRank": 7,
+      "uri": "at://did:plc:9z1x3c5v7b9n2m4k6j8h0g2f/app.bsky.feed.post/3lfd5m9c3v55e",
+      "cid": "bafyreic9e7g5i3k1m9o7q5s3u1w9y7a5c3e1g9i7k5m3o1q9s7u5w3y1a",
+      "url": "https://bsky.app/profile/nakamura-memo.bsky.social/post/3lfd5m9c3v55e",
+      "author": {
+        "did": "did:plc:9z1x3c5v7b9n2m4k6j8h0g2f",
+        "handle": "nakamura-memo.bsky.social",
+        "displayName": "中村あおい",
+        "initials": "中",
+        "avatarTone": "bg-slate-600 text-white"
+      },
+      "text": "かつてのfavstarみたいな「昨日みんなでたくさんいいねした投稿だけ静かに並んでいる場所」がやっぱりちょうどいい。アルゴリズムに追い立てられずに、1日1回だけ新聞を読む感覚で眺められる。",
+      "createdAt": "2026-12-15T20:10:00+09:00",
+      "indexedAt": "2026-12-15T20:10:05+09:00",
+      "langs": ["ja"],
+      "category": "日常",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": { "likeCount": 19840, "repostCount": 4380, "replyCount": 490, "quoteCount": 310 },
+      "score": 19840
+    },
+    {
+      "rank": 6,
+      "previousRank": 5,
+      "uri": "at://did:plc:2a4s6d8f0g1h3j5k7l9z1x3c/app.bsky.feed.post/3lfd4k8b2n66f",
+      "cid": "bafyreid2f4h6j8l0n2p4r6t8v0x2z4b6d8f0h2j4l6n8p0r2t4v6x8z0b",
+      "url": "https://bsky.app/profile/yokohama-ramen.bsky.social/post/3lfd4k8b2n66f",
+      "author": {
+        "did": "did:plc:2a4s6d8f0g1h3j5k7l9z1x3c",
+        "handle": "yokohama-ramen.bsky.social",
+        "displayName": "タカシ｜麺と味噌汁",
+        "initials": "タ",
+        "avatarTone": "bg-emerald-800 text-white"
+      },
+      "text": "白菜の芯を細切りにしてごま油と塩昆布で軽く炒め、そこに溶き卵を落として中華スープにするだけの年末救済メニュー。冷蔵庫が空っぽの日に本当に助かる。",
+      "createdAt": "2026-12-11T19:05:00+09:00",
+      "indexedAt": "2026-12-11T19:05:07+09:00",
+      "langs": ["ja"],
+      "category": "くらし",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": { "likeCount": 16920, "repostCount": 3890, "replyCount": 340, "quoteCount": 212 },
+      "score": 16920
+    },
+    {
+      "rank": 7,
+      "previousRank": null,
+      "uri": "at://did:plc:1q3w5e7r9t1y3u5i7o9p1a3s/app.bsky.feed.post/3lfd1g5x8z99j",
+      "cid": "bafyreig5i7k9m1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c3e",
+      "url": "https://bsky.app/profile/train-window.bsky.social/post/3lfd1g5x8z99j",
+      "author": {
+        "did": "did:plc:1q3w5e7r9t1y3u5i7o9p1a3s",
+        "handle": "train-window.bsky.social",
+        "displayName": "車窓ログ",
+        "initials": "車",
+        "avatarTone": "bg-slate-700 text-white"
+      },
+      "text": "帰省ラッシュの在来線で隣の小学生が「冬は空気が固いから遠くの山が近いんだよ」とお母さんに説明していて、思わず窓の外を見直してしまった。",
+      "createdAt": "2026-12-22T15:38:00+09:00",
+      "indexedAt": "2026-12-22T15:38:06+09:00",
+      "langs": ["ja"],
+      "category": "日常",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": { "likeCount": 14650, "repostCount": 2940, "replyCount": 280, "quoteCount": 176 },
+      "score": 14650
+    },
+    {
+      "rank": 8,
+      "previousRank": 8,
+      "uri": "at://did:plc:4w6e8r0t2y4u6i8o0p2a4s6d/app.bsky.feed.post/3lfd2h6c9x88h",
+      "cid": "bafyreif4h6j8l0n2p4r6t8v0x2z4b6d8f0h2j4l6n8p0r2t4v6x8z0b2d",
+      "url": "https://bsky.app/profile/koto-books.bsky.social/post/3lfd2h6c9x88h",
+      "author": {
+        "did": "did:plc:4w6e8r0t2y4u6i8o0p2a4s6d",
+        "handle": "koto-books.bsky.social",
+        "displayName": "ことのは書房",
+        "initials": "こ",
+        "avatarTone": "bg-stone-600 text-white"
+      },
+      "text": "今年いちばん心に残った本を3冊だけ机に並べてみたら、全部「静かな町で小さな商売を続ける人たち」の話だった。来年もたぶんそういう本ばかり手に取ると思う。",
+      "createdAt": "2026-12-06T11:10:00+09:00",
+      "indexedAt": "2026-12-06T11:10:03+09:00",
+      "langs": ["ja"],
+      "category": "エンタメ",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": { "likeCount": 12940, "repostCount": 2210, "replyCount": 310, "quoteCount": 140 },
+      "score": 12940
+    }
+  ]
+}

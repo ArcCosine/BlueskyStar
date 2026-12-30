@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "date": "2026-12-30",
+    "generatedAt": "2026-12-30T06:00:00+09:00",
+    "windowStart": "2026-12-29T06:00:00+09:00",
+    "windowEnd": "2026-12-30T06:00:00+09:00",
+    "region": "ja",
+    "isSampleData": true,
+    "sourceFeeds": [
+      "app.bsky.feed.searchPosts (sort=top, lang=ja)",
+      "Japanese Cluster Popular (feed)",
+      "Tech & Indie Dev JP (feed)"
+    ],
+    "scoreFormula": "like × 1.0 + repost × 2.0 + reply × 1.5 + quote × 2.5",
+    "exclusions": {
+      "totalScanned": 1480,
+      "excludedByLabel": 14,
+      "excludedByLang": 182,
+      "excludedByDuplicate": 63,
+      "excludedByOptOut": 2
+    }
+  },
+  "posts": [
+    {
+      "rank": 1,
+      "previousRank": 3,
+      "uri": "at://did:plc:7k2x9m4q1p8w3v5n6t0r2j4l/app.bsky.feed.post/3lfd9m2k8x02a",
+      "cid": "bafyreihdwdcefgh4dqkjv67uzcmw7ojee6xedzdetojuzjevtenxquvyku",
+      "url": "https://bsky.app/profile/kuroda-coffee.bsky.social/post/3lfd9m2k8x02a",
+      "author": {
+        "did": "did:plc:7k2x9m4q1p8w3v5n6t0r2j4l",
+        "handle": "kuroda-coffee.bsky.social",
+        "displayName": "黒田 健太",
+        "initials": "黒",
+        "avatarTone": "bg-slate-800 text-white"
+      },
+      "text": "年末の午前7時、まだ誰もいない近所の喫茶店で深煎りのハンドドリップを待つ時間が一年でいちばん好き。スマホを鞄にしまったまま文庫本を30ページだけ読めたので、今年はもう勝ちでいいと思う。",
+      "createdAt": "2026-12-29T22:14:00+09:00",
+      "indexedAt": "2026-12-29T22:14:12+09:00",
+      "langs": ["ja"],
+      "category": "くらし",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": {
+        "likeCount": 4820,
+        "repostCount": 1140,
+        "replyCount": 186,
+        "quoteCount": 92
+      },
+      "score": 7609,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/tokyo_morning_coffee_1798649307835.jpg",
+        "alt": "朝の光が差し込む木のテーブルに置かれた陶器のコーヒーカップと開いた単行本",
+        "aspectRatio": "16/9"
+      }
+    },
+    {
+      "rank": 2,
+      "previousRank": 1,
+      "uri": "at://did:plc:3m9p2r7t5v1x8z4c6b0n2k5q/app.bsky.feed.post/3lfd8q7p2w11b",
+      "cid": "bafyreig5x2n4k7p9q1r3s5t7u9v2w4x6y8z0a1b3c5d7e9f1g3h5j7k9m2",
+      "url": "https://bsky.app/profile/haru-walk.bsky.social/post/3lfd8q7p2w11b",
+      "author": {
+        "did": "did:plc:3m9p2r7t5v1x8z4c6b0n2k5q",
+        "handle": "haru-walk.bsky.social",
+        "displayName": "はるか｜町家と光",
+        "initials": "は",
+        "avatarTone": "bg-stone-700 text-white"
+      },
+      "text": "雨上がりの朝6時台、京都の細い路地を歩いていたら提灯の灯りだけが石畳に長く伸びていて息をのんだ。冬の京都は早起きした分だけ静かな景色に出会える。",
+      "createdAt": "2026-12-29T20:42:00+09:00",
+      "indexedAt": "2026-12-29T20:42:08+09:00",
+      "langs": ["ja"],
+      "category": "写真",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": {
+        "likeCount": 4215,
+        "repostCount": 982,
+        "replyCount": 144,
+        "quoteCount": 74
+      },
+      "score": 6580,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/kyoto_winter_street_1798649307447.jpg",
+        "alt": "雨上がりの朝の京都の町家通り。提灯の暖かい灯りが濡れた石畳に反射している",
+        "aspectRatio": "4/3",
+        "imageCount": 4
+      }
+    },
+    {
+      "rank": 3,
+      "previousRank": null,
+      "uri": "at://did:plc:8q4w2e6r9t1y5u3i7o0p2a4s/app.bsky.feed.post/3lfd7z1v9m44c",
+      "cid": "bafyreia2c4e6g8i0k2m4o6q8s0u2w4y6a8c0e2g4i6k8m0o2q4s6u8w0y2",
+      "url": "https://bsky.app/profile/mugi-tabby.bsky.social/post/3lfd7z1v9m44c",
+      "author": {
+        "did": "did:plc:8q4w2e6r9t1y5u3i7o0p2a4s",
+        "handle": "mugi-tabby.bsky.social",
+        "displayName": "むぎの飼い主",
+        "initials": "む",
+        "avatarTone": "bg-amber-900 text-white"
+      },
+      "text": "大掃除をはじめようと掃除機を出した瞬間、日だまりの座布団の上で「俺は今ものすごく忙しい」という顔をして丸くなった猫の説得力がすごくて負けました。",
+      "createdAt": "2026-12-29T18:05:00+09:00",
+      "indexedAt": "2026-12-29T18:05:09+09:00",
+      "langs": ["ja"],
+      "category": "日常",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": {
+        "likeCount": 3890,
+        "repostCount": 710,
+        "replyCount": 212,
+        "quoteCount": 58
+      },
+      "score": 5773,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/sleeping_cat_sunbeam_1798649306533.jpg",
+        "alt": "冬の日差しが差し込む窓際のリネンクッションで丸くなって眠るキジトラ猫",
+        "aspectRatio": "4/3",
+        "imageCount": 2
+      }
+    },
+    {
+      "rank": 4,
+      "previousRank": 5,
+      "uri": "at://did:plc:5d8f1g3h7j2k9l4z6x0c2v4b/app.bsky.feed.post/3lfd6p4n8k22d",
+      "cid": "bafyreib1d3f5h7j9l1n3p5r7t9v1x3z5b7d9f1h3j5l7n9p1r3t5v7x9z1",
+      "url": "https://bsky.app/profile/sato-dev.bsky.social/post/3lfd6p4n8k22d",
+      "author": {
+        "did": "did:plc:5d8f1g3h7j2k9l4z6x0c2v4b",
+        "handle": "sato-dev.bsky.social",
+        "displayName": "佐藤 悠真",
+        "initials": "佐",
+        "avatarTone": "bg-[#0B5FD9] text-white"
+      },
+      "text": "個人開発のランキングサイト、DBを頑張って立てる前に「1日1回GitHub Actionsで静的JSONを作ってCloudflare Pagesに置く」だけで9割の要件が月額0円で完結する。運用が楽だと長く続く。",
+      "createdAt": "2026-12-29T16:30:00+09:00",
+      "indexedAt": "2026-12-29T16:30:11+09:00",
+      "langs": ["ja"],
+      "category": "技術",
+      "sourceFeed": "Tech & Indie Dev JP",
+      "labels": [],
+      "metrics": {
+        "likeCount": 2940,
+        "repostCount": 890,
+        "replyCount": 134,
+        "quoteCount": 116
+      },
+      "score": 5211,
+      "media": {
+        "type": "image",
+        "url": "/src/assets/images/minimal_developer_desk_1798649306637.jpg",
+        "alt": "窓際の木製デスクに置かれたノートPCとクリーム色のメカニカルキーボード、ノートと万年筆",
+        "aspectRatio": "4/3",
+        "imageCount": 3
+      }
+    },
+    {
+      "rank": 5,
+      "previousRank": 2,
+      "uri": "at://did:plc:9z1x3c5v7b9n2m4k6j8h0g2f/app.bsky.feed.post/3lfd5m9c3v55e",
+      "cid": "bafyreic9e7g5i3k1m9o7q5s3u1w9y7a5c3e1g9i7k5m3o1q9s7u5w3y1a",
+      "url": "https://bsky.app/profile/nakamura-memo.bsky.social/post/3lfd5m9c3v55e",
+      "author": {
+        "did": "did:plc:9z1x3c5v7b9n2m4k6j8h0g2f",
+        "handle": "nakamura-memo.bsky.social",
+        "displayName": "中村あおい",
+        "initials": "中",
+        "avatarTone": "bg-slate-600 text-white"
+      },
+      "text": "かつてのfavstarみたいな「昨日みんなでたくさんいいねした投稿だけ静かに並んでいる場所」がやっぱりちょうどいい。アルゴリズムに追い立てられずに、1日1回だけ新聞を読む感覚で眺められるSNSの楽しみ方。",
+      "createdAt": "2026-12-29T15:18:00+09:00",
+      "indexedAt": "2026-12-29T15:18:05+09:00",
+      "langs": ["ja"],
+      "category": "日常",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": {
+        "likeCount": 2680,
+        "repostCount": 642,
+        "replyCount": 98,
+        "quoteCount": 64
+      },
+      "score": 4271
+    },
+    {
+      "rank": 6,
+      "previousRank": 8,
+      "uri": "at://did:plc:2a4s6d8f0g1h3j5k7l9z1x3c/app.bsky.feed.post/3lfd4k8b2n66f",
+      "cid": "bafyreid2f4h6j8l0n2p4r6t8v0x2z4b6d8f0h2j4l6n8p0r2t4v6x8z0b",
+      "url": "https://bsky.app/profile/yokohama-ramen.bsky.social/post/3lfd4k8b2n66f",
+      "author": {
+        "did": "did:plc:2a4s6d8f0g1h3j5k7l9z1x3c",
+        "handle": "yokohama-ramen.bsky.social",
+        "displayName": "タカシ｜麺と味噌汁",
+        "initials": "タ",
+        "avatarTone": "bg-emerald-800 text-white"
+      },
+      "text": "白菜の芯を細切りにしてごま油と塩昆布で軽く炒め、そこに溶き卵を落として中華スープにするだけの年末救済メニュー。冷蔵庫が空っぽの日に本当に助かる。",
+      "createdAt": "2026-12-29T13:52:00+09:00",
+      "indexedAt": "2026-12-29T13:52:07+09:00",
+      "langs": ["ja"],
+      "category": "くらし",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": {
+        "likeCount": 2310,
+        "repostCount": 524,
+        "replyCount": 62,
+        "quoteCount": 31
+      },
+      "score": 3529
+    },
+    {
+      "rank": 7,
+      "previousRank": null,
+      "uri": "at://did:plc:6t8y0u2i4o6p8a0s2d4f6g8h/app.bsky.feed.post/3lfd3j7v1c77g",
+      "cid": "bafyreie3g5i7k9m1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c",
+      "url": "https://bsky.app/profile/atproto-notes.bsky.social/post/3lfd3j7v1c77g",
+      "author": {
+        "did": "did:plc:6t8y0u2i4o6p8a0s2d4f6g8h",
+        "handle": "atproto-notes.bsky.social",
+        "displayName": "AT Protocol 備忘録",
+        "initials": "A",
+        "avatarTone": "bg-sky-900 text-white"
+      },
+      "text": "Blueskyの検索API（searchPosts）でページネーションするとき、未認証だと403が返ることがあるのをハマって学んだ。定期バッチでは専用アカウントのApp Passwordでセッションを張っておくと安定する。",
+      "createdAt": "2026-12-29T12:24:00+09:00",
+      "indexedAt": "2026-12-29T12:24:15+09:00",
+      "langs": ["ja"],
+      "category": "技術",
+      "sourceFeed": "Tech & Indie Dev JP",
+      "labels": [],
+      "metrics": {
+        "likeCount": 1840,
+        "repostCount": 612,
+        "replyCount": 54,
+        "quoteCount": 48
+      },
+      "score": 3265
+    },
+    {
+      "rank": 8,
+      "previousRank": 6,
+      "uri": "at://did:plc:4w6e8r0t2y4u6i8o0p2a4s6d/app.bsky.feed.post/3lfd2h6c9x88h",
+      "cid": "bafyreif4h6j8l0n2p4r6t8v0x2z4b6d8f0h2j4l6n8p0r2t4v6x8z0b2d",
+      "url": "https://bsky.app/profile/koto-books.bsky.social/post/3lfd2h6c9x88h",
+      "author": {
+        "did": "did:plc:4w6e8r0t2y4u6i8o0p2a4s6d",
+        "handle": "koto-books.bsky.social",
+        "displayName": "ことのは書房",
+        "initials": "こ",
+        "avatarTone": "bg-stone-600 text-white"
+      },
+      "text": "今年いちばん心に残った本を3冊だけ机に並べてみたら、全部「静かな町で小さな商売を続ける人たち」の話だった。来年もたぶんそういう本ばかり手に取ると思う。",
+      "createdAt": "2026-12-29T11:10:00+09:00",
+      "indexedAt": "2026-12-29T11:10:03+09:00",
+      "langs": ["ja"],
+      "category": "エンタメ",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": {
+        "likeCount": 1720,
+        "repostCount": 318,
+        "replyCount": 88,
+        "quoteCount": 29
+      },
+      "score": 2561
+    },
+    {
+      "rank": 9,
+      "previousRank": 12,
+      "uri": "at://did:plc:1q3w5e7r9t1y3u5i7o9p1a3s/app.bsky.feed.post/3lfd1g5x8z99j",
+      "cid": "bafyreig5i7k9m1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c3e",
+      "url": "https://bsky.app/profile/train-window.bsky.social/post/3lfd1g5x8z99j",
+      "author": {
+        "did": "did:plc:1q3w5e7r9t1y3u5i7o9p1a3s",
+        "handle": "train-window.bsky.social",
+        "displayName": "車窓ログ",
+        "initials": "車",
+        "avatarTone": "bg-slate-700 text-white"
+      },
+      "text": "帰省ラッシュの在来線で隣の小学生が「冬は空気が固いから遠くの山が近いんだよ」とお母さんに説明していて、思わず窓の外を見直してしまった。",
+      "createdAt": "2026-12-29T10:38:00+09:00",
+      "indexedAt": "2026-12-29T10:38:06+09:00",
+      "langs": ["ja"],
+      "category": "日常",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": {
+        "likeCount": 1590,
+        "repostCount": 284,
+        "replyCount": 42,
+        "quoteCount": 24
+      },
+      "score": 2281
+    },
+    {
+      "rank": 10,
+      "previousRank": 9,
+      "uri": "at://did:plc:7b9n1m3k5j7h9g1f3d5s7a9p/app.bsky.feed.post/3lfc9f4z7w00k",
+      "cid": "bafyreih6j8l0n2p4r6t8v0x2z4b6d8f0h2j4l6n8p0r2t4v6x8z0b2d4f",
+      "url": "https://bsky.app/profile/yui-cinema.bsky.social/post/3lfc9f4z7w00k",
+      "author": {
+        "did": "did:plc:7b9n1m3k5j7h9g1f3d5s7a9p",
+        "handle": "yui-cinema.bsky.social",
+        "displayName": "結衣｜映画と字幕",
+        "initials": "結",
+        "avatarTone": "bg-indigo-900 text-white"
+      },
+      "text": "【ネタバレ配慮】昨晩見た映画のラスト10分、台詞がほとんどないのに電車の踏み切り音と雨音だけで感情が全部つながる演出が見事だった。劇場で見逃したのを今年いちばん後悔している。",
+      "createdAt": "2026-12-29T09:50:00+09:00",
+      "indexedAt": "2026-12-29T09:50:08+09:00",
+      "langs": ["ja"],
+      "category": "エンタメ",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": ["spoiler"],
+      "metrics": {
+        "likeCount": 1410,
+        "repostCount": 265,
+        "replyCount": 68,
+        "quoteCount": 22
+      },
+      "score": 2097
+    },
+    {
+      "rank": 11,
+      "previousRank": 14,
+      "uri": "at://did:plc:8j0k2l4z6x8c0v2b4n6m8q0w/app.bsky.feed.post/3lfc8e3y6v11l",
+      "cid": "bafyreii7k9m1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c3e5g",
+      "url": "https://bsky.app/profile/design-grid.bsky.social/post/3lfc8e3y6v11l",
+      "author": {
+        "did": "did:plc:8j0k2l4z6x8c0v2b4n6m8q0w",
+        "handle": "design-grid.bsky.social",
+        "displayName": "水谷 怜",
+        "initials": "水",
+        "avatarTone": "bg-teal-900 text-white"
+      },
+      "text": "ランキングUIを作るとき、順位やいいね数に `tabular-nums` を当てるだけで視線の引っかかりが消えて一気に読み物として気持ちよくなる。日本語本文と等幅数字の組み合わせ、やっぱり好きだな。",
+      "createdAt": "2026-12-29T09:14:00+09:00",
+      "indexedAt": "2026-12-29T09:14:05+09:00",
+      "langs": ["ja"],
+      "category": "技術",
+      "sourceFeed": "Tech & Indie Dev JP",
+      "labels": [],
+      "metrics": {
+        "likeCount": 1245,
+        "repostCount": 298,
+        "replyCount": 36,
+        "quoteCount": 19
+      },
+      "score": 1943
+    },
+    {
+      "rank": 12,
+      "previousRank": null,
+      "uri": "at://did:plc:3e5r7t9y1u3i5o7p9a1s3d5f/app.bsky.feed.post/3lfc7d2x5u22m",
+      "cid": "bafyreij8l0n2p4r6t8v0x2z4b6d8f0h2j4l6n8p0r2t4v6x8z0b2d4f6h",
+      "url": "https://bsky.app/profile/nordic-tea.bsky.social/post/3lfc7d2x5u22m",
+      "author": {
+        "did": "did:plc:3e5r7t9y1u3i5o7p9a1s3d5f",
+        "handle": "nordic-tea.bsky.social",
+        "displayName": "みなみ｜ほうじ茶派",
+        "initials": "み",
+        "avatarTone": "bg-stone-700 text-white"
+      },
+      "text": "換気扇の掃除だけ終わらせて、あとは「見えないところは来年の私がやる」と堂々と宣言した。温かいほうじ茶がうまい。",
+      "createdAt": "2026-12-29T08:40:00+09:00",
+      "indexedAt": "2026-12-29T08:40:04+09:00",
+      "langs": ["ja"],
+      "category": "くらし",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": {
+        "likeCount": 1190,
+        "repostCount": 182,
+        "replyCount": 48,
+        "quoteCount": 12
+      },
+      "score": 1656
+    },
+    {
+      "rank": 13,
+      "previousRank": 11,
+      "uri": "at://did:plc:5g7h9j1k3l5z7x9c1v3b5n7m/app.bsky.feed.post/3lfc6c1w4t33n",
+      "cid": "bafyreik9m1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c3e5g7i",
+      "url": "https://bsky.app/profile/hokkaido-photo.bsky.social/post/3lfc6c1w4t33n",
+      "author": {
+        "did": "did:plc:5g7h9j1k3l5z7x9c1v3b5n7m",
+        "handle": "hokkaido-photo.bsky.social",
+        "displayName": "小樽フィルム",
+        "initials": "小",
+        "avatarTone": "bg-slate-800 text-white"
+      },
+      "text": "氷点下6度でカメラのバッテリー残量が急に半分になる季節が来た。予備バッテリーを内ポケットで温めながら撮影するのも冬の恒例行事。",
+      "createdAt": "2026-12-29T08:05:00+09:00",
+      "indexedAt": "2026-12-29T08:05:09+09:00",
+      "langs": ["ja"],
+      "category": "写真",
+      "sourceFeed": "searchPosts (sort=top, lang=ja)",
+      "labels": [],
+      "metrics": {
+        "likeCount": 985,
+        "repostCount": 144,
+        "replyCount": 32,
+        "quoteCount": 10
+      },
+      "score": 1346
+    },
+    {
+      "rank": 14,
+      "previousRank": 15,
+      "uri": "at://did:plc:9p1a3s5d7f9g1h3j5k7l9z1x/app.bsky.feed.post/3lfc5b0v3s44p",
+      "cid": "bafyreil0n2p4r6t8v0x2z4b6d8f0h2j4l6n8p0r2t4v6x8z0b2d4f6h8j",
+      "url": "https://bsky.app/profile/retro-game-jp.bsky.social/post/3lfc5b0v3s44p",
+      "author": {
+        "did": "did:plc:9p1a3s5d7f9g1h3j5k7l9z1x",
+        "handle": "retro-game-jp.bsky.social",
+        "displayName": "あきと｜積ゲー崩し",
+        "initials": "あ",
+        "avatarTone": "bg-zinc-700 text-white"
+      },
+      "text": "年末年始に長編RPGを1本クリアするぞと意気込んで始めたら、序盤の釣りミニゲームで2時間溶けていた。今年もだめかもしれない。",
+      "createdAt": "2026-12-29T07:22:00+09:00",
+      "indexedAt": "2026-12-29T07:22:02+09:00",
+      "langs": ["ja"],
+      "category": "エンタメ",
+      "sourceFeed": "Japanese Cluster Popular",
+      "labels": [],
+      "metrics": {
+        "likeCount": 910,
+        "repostCount": 122,
+        "replyCount": 40,
+        "quoteCount": 8
+      },
+      "score": 1234
+    },
+    {
+      "rank": 15,
+      "previousRank": 13,
+      "uri": "at://did:plc:2c4v6b8n0m2q4w6e8r0t2y4u/app.bsky.feed.post/3lfc4a9u2r55q",
+      "cid": "bafyreim1o3q5s7u9w1y3a5c7e9g1i3k5m7o9q1s3u5w7y9a1c3e5g7i9k",
+      "url": "https://bsky.app/profile/cf-worker-memo.bsky.social/post/3lfc4a9u2r55q",
+      "author": {
+        "did": "did:plc:2c4v6b8n0m2q4w6e8r0t2y4u",
+        "handle": "cf-worker-memo.bsky.social",
+        "displayName": "エッジメモ",
+        "initials": "エ",
+        "avatarTone": "bg-sky-800 text-white"
+      },
+      "text": "Cloudflare Pagesは独自ドメインなしでも `*.pages.dev` でSSL付き・CDN配信されるので、個人ツールの検証段階なら十分すぎる。まず公開してからドメインが必要になったら考えればいい。",
+      "createdAt": "2026-12-29T06:45:00+09:00",
+      "indexedAt": "2026-12-29T06:45:10+09:00",
+      "langs": ["ja"],
+      "category": "技術",
+      "sourceFeed": "Tech & Indie Dev JP",
+      "labels": [],
+      "metrics": {
+        "likeCount": 815,
+        "repostCount": 156,
+        "replyCount": 18,
+        "quoteCount": 14
+      },
+      "score": 1189
+    }
+  ]
+}
