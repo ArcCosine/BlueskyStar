@@ -4,12 +4,13 @@ export interface PostAuthor {
   did: string;
   handle: string;
   displayName: string;
+  avatar?: string;
   initials: string;
   avatarTone: string;
 }
 
 export interface PostMedia {
-  type: 'image';
+  type: 'image' | 'video';
   url: string;
   alt: string;
   aspectRatio: '16/9' | '4/3';
@@ -38,7 +39,6 @@ export interface RankingPost {
   sourceFeed: string;
   labels: string[];
   metrics: PostMetrics;
-  score: number;
   media?: PostMedia;
 }
 
@@ -59,7 +59,6 @@ export interface RankingMeta {
   region: string;
   isSampleData: boolean;
   sourceFeeds: string[];
-  scoreFormula: string;
   exclusions: RankingExclusionSummary;
 }
 

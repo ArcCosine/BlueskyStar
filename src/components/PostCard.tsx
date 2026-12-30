@@ -1,27 +1,57 @@
 import { useState } from 'react';
-import type { RankingPost } from '../types/ranking';
+import type { PostAuthor, PostMedia, RankingPost } from '../types/ranking';
 import { formatNumber, formatTimeJST, getRankDelta } from '../utils/format';
-import { Eye, Heart, ImageOff, MessageSquare, Repeat2 } from 'lucide-react';
+import { Eye, Heart, ImageOff, MessageSquare, Play, Repeat2 } from 'lucide-react';
+
+interface AuthorAvatarProps {
+  author: PostAuthor;
+  sizeClass: string;
+  textClass: string;
+}
+
+function AuthorAvatar({ author, sizeClass, textClass }: AuthorAvatarProps) {
+  const [failed, setFailed] = useState(false);
+
+  if (author.avatar && !failed) {
+    return (
+      <img
+        src={author.avatar}
+        alt=""
+        loading="lazy"
+        referrerPolicy="no-referrer"
+        onError={() => setFailed(true)}
+        className={`shrink-0 rounded-full border border-slate-200/80 bg-slate-100 object-cover ${sizeClass}`}
+      />
+    );
+  }
+
+  return (
+    <div
+      className={`flex shrink-0 items-center justify-center rounded-full font-semibold ${sizeClass} ${textClass} ${author.avatarTone}`}
+      aria-hidden="true"
+    >
+      {author.initials}
+    </div>
+  );
+}
 
 interface PostMediaFrameProps {
-  url: string;
-  alt: string;
+  media: PostMedia;
   href: string;
   aspectClass: string;
-  imageCount?: number;
   compact?: boolean;
 }
 
 function PostMediaFrame({
-  url,
-  alt,
+  media,
   href,
   aspectClass,
-  imageCount,
   compact = false,
 }: PostMediaFrameProps) {
+  const { url, alt, imageCount, type } = media;
   const [failed, setFailed] = useState(false);
   const hasMultiple = typeof imageCount === 'number' && imageCount > 1;
+  const isVideo = type === 'video';
 
   if (failed) {
     return (
@@ -49,16 +79,35 @@ function PostMediaFrame({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={hasMultiple ? `${alt}（全${imageCount}枚・Blueskyで開く）` : `${alt}（Blueskyで開く）`}
+      aria-label={
+        isVideo
+          ? `${alt}（動画・Blueskyで開く）`
+          : hasMultiple
+            ? `${alt}（全${imageCount}枚・Blueskyで開く）`
+            : `${alt}（Blueskyで開く）`
+      }
       className={`relative block overflow-hidden rounded-lg border border-slate-200/80 bg-slate-100 ${aspectClass}`}
     >
       <img
         src={url}
         alt={alt}
+        loading={compact ? 'lazy' : undefined}
         referrerPolicy="no-referrer"
         onError={() => setFailed(true)}
         className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.015]"
       />
+      {isVideo && (
+        <span
+          className={`absolute inline-flex items-center gap-1 rounded bg-slate-900/75 font-medium text-white backdrop-blur-[2px] ${
+            compact
+              ? 'left-1.5 bottom-1.5 px-1.5 py-0.5 text-[10px] leading-none'
+              : 'left-2.5 bottom-2.5 px-2 py-0.5 text-[11px] leading-tight'
+          }`}
+        >
+          <Play className={compact ? 'h-2.5 w-2.5 fill-white' : 'h-3 w-3 fill-white'} aria-hidden="true" />
+          動画
+        </span>
+      )}
       {hasMultiple && (
         <span
           className={`absolute rounded bg-slate-900/75 font-mono font-medium text-white tabular-nums backdrop-blur-[2px] ${
@@ -231,12 +280,7 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
             </div>
 
             <div className="flex items-center gap-3 pt-2">
-              <div
-                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-semibold ${post.author.avatarTone}`}
-                aria-hidden="true"
-              >
-                {post.author.initials}
-              </div>
+              <AuthorAvatar author={post.author} sizeClass="h-9 w-9" textClass="text-sm" />
               <div className="min-w-0">
                 <p className="truncate text-sm font-semibold text-slate-900">
                   {post.author.displayName}
@@ -251,10 +295,8 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
           {post.media && (
             <div className="flex flex-col justify-center lg:col-span-6">
               <PostMediaFrame
-                url={post.media.url}
-                alt={post.media.alt}
+                media={post.media}
                 href={post.url}
-                imageCount={post.media.imageCount}
                 aspectClass="aspect-[16/10] lg:h-full"
               />
             </div>
@@ -326,10 +368,8 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
 
           {post.media && (
             <PostMediaFrame
-              url={post.media.url}
-              alt={post.media.alt}
+              media={post.media}
               href={post.url}
-              imageCount={post.media.imageCount}
               aspectClass="aspect-[4/3]"
             />
           )}
@@ -361,12 +401,7 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
         </div>
 
         <div className="mt-6 flex items-center gap-2.5 border-t border-slate-200/70 pt-3.5">
-          <div
-            className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ${post.author.avatarTone}`}
-            aria-hidden="true"
-          >
-            {post.author.initials}
-          </div>
+          <AuthorAvatar author={post.author} sizeClass="h-7 w-7" textClass="text-xs" />
           <div className="min-w-0">
             <p className="truncate text-xs font-semibold text-slate-900">
               {post.author.displayName}
@@ -459,10 +494,8 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
         {post.media && (
           <div className="md:col-span-2">
             <PostMediaFrame
-              url={post.media.url}
-              alt={post.media.alt}
+              media={post.media}
               href={post.url}
-              imageCount={post.media.imageCount}
               aspectClass="aspect-[4/3]"
               compact
             />

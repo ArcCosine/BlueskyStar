@@ -10,10 +10,12 @@ import { formatDateTimeFullJST, formatNumber } from './utils/format';
 import { Header } from './components/Header';
 import { PostCard } from './components/PostCard';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 const PERIODS: Array<{ id: PeriodKey; label: string; title: string; url: string }> = [
-  { id: 'daily', label: '日次', title: '今日の人気ポスト', url: '/data/ranking.json' },
-  { id: 'weekly', label: '週次', title: '今週の人気ポスト', url: '/data/ranking-weekly.json' },
-  { id: 'monthly', label: '月次', title: '今月の人気ポスト', url: '/data/ranking-monthly.json' },
+  { id: 'daily', label: '日次', title: '今日の人気ポスト', url: `${BASE_URL}data/ranking.json` },
+  { id: 'weekly', label: '週次', title: '今週の人気ポスト', url: `${BASE_URL}data/ranking-weekly.json` },
+  { id: 'monthly', label: '月次', title: '今月の人気ポスト', url: `${BASE_URL}data/ranking-monthly.json` },
 ];
 
 const CATEGORIES: Array<'all' | PostCategory> = [
@@ -170,7 +172,9 @@ export default function App() {
                     <span className="text-slate-300" aria-hidden="true">
                       ·
                     </span>
-                    <span>サンプルデータ</span>
+                    <span>
+                      {snapshot.meta.isSampleData ? 'サンプルデータ' : 'いいね数順'}
+                    </span>
                   </div>
                   <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
                     {activePeriod.title}
@@ -371,12 +375,29 @@ export default function App() {
       </main>
 
       <footer className="mt-16 border-t border-slate-200 bg-slate-50/50">
-        <div className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-6 text-xs text-slate-500 sm:px-6">
-          <span className="font-display-num font-semibold text-slate-800">
-            BskyStar
-          </span>
-          <span aria-hidden="true">·</span>
-          <span>表示中の投稿はサンプルデータです</span>
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="font-display-num font-semibold text-slate-800">
+              BskyStar
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>
+              {snapshot?.meta.isSampleData
+                ? '表示中の投稿はサンプルデータです'
+                : '日本語圏のBluesky人気ポストを毎日自動集計（いいね数順）'}
+            </span>
+          </div>
+          <p className="text-slate-500">
+            &copy; 2027{' '}
+            <a
+              href="https://bsky.app/profile/tunsns.net"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-slate-700 underline decoration-slate-300 underline-offset-4 transition-colors hover:text-[#0B5FD9] hover:decoration-[#0B5FD9]"
+            >
+              ArcCosine
+            </a>
+          </p>
         </div>
       </footer>
     </div>

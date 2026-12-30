@@ -108,22 +108,3 @@ export function validateRankingSnapshot(raw: unknown): {
 
   return { ok: true, data: raw as RankingSnapshot };
 }
-
-export function calcBreakdown(metrics: {
-  likeCount: number;
-  repostCount: number;
-  replyCount: number;
-  quoteCount: number;
-}) {
-  const like = metrics.likeCount * 1;
-  const repost = metrics.repostCount * 2;
-  const reply = metrics.replyCount * 1.5;
-  const quote = metrics.quoteCount * 2.5;
-  return {
-    like,
-    repost,
-    reply,
-    quote,
-    total: Math.round(like + repost + reply + quote),
-  };
-}

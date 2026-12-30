@@ -1,35 +1,13 @@
 [
   {
-    "date": "2026-12-30",
-    "label": "2026年12月30日",
-    "path": "/data/ranking.json",
-    "postCount": 15,
-    "totalLikes": 32560,
-    "totalReposts": 7269,
-    "topLikes": 4820,
-    "topPostExcerpt": "年末の午前7時、まだ誰もいない近所の喫茶店で深煎りのハンドドリップを待つ時間が一年でいちばん好き。",
-    "topAuthorHandle": "kuroda-coffee.bsky.social"
-  },
-  {
-    "date": "2026-12-29",
-    "label": "2026年12月29日",
-    "path": "/data/archive/2026-12-29.json",
-    "postCount": 6,
-    "totalLikes": 15430,
-    "totalReposts": 3466,
-    "topLikes": 3910,
-    "topPostExcerpt": "冬の京都は日が落ちるのが早い分、午後4時半ごろの薄い青と町家の電球色が混ざる時間がいちばん美しい。",
-    "topAuthorHandle": "haru-walk.bsky.social"
-  },
-  {
-    "date": "2026-12-28",
-    "label": "2026年12月28日",
-    "path": "/data/archive/2026-12-28.json",
-    "postCount": 5,
-    "totalLikes": 11590,
-    "totalReposts": 2238,
-    "topLikes": 3480,
-    "topPostExcerpt": "年末に買い出しへ行く前に冷蔵庫の中身をメモするようになったら、毎年余っていたかまぼこが今年ついにちょうど食べきれそう。",
-    "topAuthorHandle": "nakamura-memo.bsky.social"
+    "date": "2026-12-31",
+    "label": "2026年12月31日",
+    "path": "data/ranking.json",
+    "postCount": 30,
+    "totalLikes": 19336,
+    "totalReposts": 5045,
+    "topLikes": 2402,
+    "topPostExcerpt": "2026年もBlueskyをご利用いただき、ありがとうございました🦋 今年4月、英語以外の言語では初の公式アカウントとして開設してから、たくさんのご意見や温か",
+    "topAuthorHandle": "jp.bsky.app"
   }
 ]

@@ -1,0 +1,67 @@
+{
+  "maxPostsPerRanking": 30,
+  "maxPostsPerAuthor": 3,
+  "archiveRetentionDays": 90,
+  "feeds": [
+    {
+      "name": "Discover (ja)",
+      "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/whats-hot",
+      "maxPages": 5,
+      "categoryHint": null
+    },
+    {
+      "name": "JPトレンド",
+      "uri": "at://did:plc:tbdpcj6vyk2msf2iy4ojrg5j/app.bsky.feed.generator/aaaiw7rnvfkvq",
+      "maxPages": 4,
+      "categoryHint": null
+    },
+    {
+      "name": "Japanese Super Hot",
+      "uri": "at://did:plc:ilxxgyz7oz7mysber4omeqrg/app.bsky.feed.generator/aaahn3ic3dtyi",
+      "maxPages": 4,
+      "categoryHint": null
+    },
+    {
+      "name": "JP+Image+Hot",
+      "uri": "at://did:plc:ujbv5agep7botiks7dozqbo3/app.bsky.feed.generator/aaajg6yy7bbp6",
+      "maxPages": 4,
+      "categoryHint": null
+    },
+    {
+      "name": "JP+Illust+Hot",
+      "uri": "at://did:plc:ujbv5agep7botiks7dozqbo3/app.bsky.feed.generator/aaajfu5lurq44",
+      "maxPages": 3,
+      "categoryHint": "エンタメ"
+    },
+    {
+      "name": "JP+Text+Hot",
+      "uri": "at://did:plc:ujbv5agep7botiks7dozqbo3/app.bsky.feed.generator/aaajgchr4xkfw",
+      "maxPages": 3,
+      "categoryHint": null
+    },
+    {
+      "name": "人気ポスト",
+      "uri": "at://did:plc:wk4tu74hn5latipah2hiy75x/app.bsky.feed.generator/aaaak46haxfr2",
+      "maxPages": 3,
+      "categoryHint": null
+    },
+    {
+      "name": "JP+Image+CatDog",
+      "uri": "at://did:plc:ujbv5agep7botiks7dozqbo3/app.bsky.feed.generator/aaajfp7z22wew",
+      "maxPages": 2,
+      "categoryHint": "写真"
+    },
+    {
+      "name": "どうでもいい写真部",
+      "uri": "at://did:plc:aajyn6qzw67cnmwf7zxzbjdy/app.bsky.feed.generator/aaad7pqeseebk",
+      "maxPages": 2,
+      "categoryHint": "写真"
+    },
+    {
+      "name": "Web技術（日本語）",
+      "uri": "at://did:plc:qr24juvz64jov5b6iwzpcm3o/app.bsky.feed.generator/aaajvukx35st4",
+      "maxPages": 2,
+      "categoryHint": "技術"
+    }
+  ]
+}
