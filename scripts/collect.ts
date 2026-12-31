@@ -3,6 +3,7 @@ import path from 'path';
 import type { ArchiveEntry, PostCategory, RankingSnapshot } from '../src/types/ranking';
 import { validateRankingSnapshot } from '../src/utils/format';
 import { fetchFeed, fetchPostsByUris } from './lib/bsky';
+import { applyLocalSensitiveImageDetection } from './lib/nsfw';
 import {
   buildRankingSnapshot,
   formatDateKeyJST,
@@ -175,34 +176,8 @@ async function main(): Promise<void> {
     throw new Error('Daily ranking produced 0 eligible posts.');
   }
 
-  writeSnapshotValidated(dailyPath, dailySnapshot);
-  const todayArchivePath = path.join(ARCHIVE_DIR, `${todayKey}.json`);
-  writeSnapshotValidated(todayArchivePath, dailySnapshot);
-  printSummary('daily', dailySnapshot);
-
-  // 3. Load real archives, enforce retention, and rebuild archive/index.json
-  const allArchives = loadRealArchives();
-  const cutoffDate = new Date(now.getTime() - feedsConfig.archiveRetentionDays * 24 * 60 * 60 * 1000);
-  const cutoffKey = formatDateKeyJST(cutoffDate);
-
-  const retainedArchives: Array<{ dateKey: string; filePath: string; snapshot: RankingSnapshot }> = [];
-  for (const arc of allArchives) {
-    if (arc.dateKey < cutoffKey) {
-      fs.rmSync(arc.filePath, { force: true });
-      console.log(`[archive] Pruned old archive: ${arc.dateKey}`);
-      continue;
-    }
-    retainedArchives.push(arc);
-  }
-
-  const archiveIndex: ArchiveEntry[] = retainedArchives.map((arc, idx) =>
-    buildArchiveEntry(arc.dateKey, arc.snapshot, idx === 0 && arc.dateKey === todayKey)
-  );
-  fs.writeFileSync(
-    path.join(ARCHIVE_DIR, 'index.json'),
-    `${JSON.stringify(archiveIndex, null, 2)}\n`,
-    'utf-8'
-  );
+  // 3. Load existing real archives (before adding today's archive) for weekly/monthly lookup
+  const existingArchives = loadRealArchives().filter((arc) => arc.dateKey !== todayKey);
 
   // 4. Collect historical URIs from past 7d / 30d archives and refresh live metrics via getPosts
   const weeklyWindowStart = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
@@ -216,7 +191,7 @@ async function main(): Promise<void> {
   const weeklyUris = new Set<string>();
   const monthlyUris = new Set<string>();
 
-  for (const arc of retainedArchives) {
+  for (const arc of existingArchives) {
     if (arc.dateKey >= monthlyCutoffKey) {
       for (const p of arc.snapshot.posts) {
         monthlyUris.add(p.uri);
@@ -233,7 +208,7 @@ async function main(): Promise<void> {
     }
   }
 
-  // Only fetch archived URIs that are not already in liveCandidates (or refresh all archived URIs)
+  // Only fetch archived URIs that are not already in liveCandidates
   const liveUriSet = new Set(liveCandidates.map((c) => c.post.uri));
   const urisToRefresh = Array.from(monthlyUris).filter((uri) => !liveUriSet.has(uri));
 
@@ -262,7 +237,7 @@ async function main(): Promise<void> {
     return combined;
   };
 
-  // 5. Build Weekly snapshot
+  // 5. Build Weekly & Monthly snapshots
   const weeklySnapshot = buildRankingSnapshot({
     dateKey: todayKey,
     generatedAt: now,
@@ -275,10 +250,7 @@ async function main(): Promise<void> {
     maxPosts: feedsConfig.maxPostsPerRanking,
     maxPostsPerAuthor: feedsConfig.maxPostsPerAuthor,
   });
-  writeSnapshotValidated(weeklyPath, weeklySnapshot);
-  printSummary('weekly', weeklySnapshot);
 
-  // 6. Build Monthly snapshot
   const monthlySnapshot = buildRankingSnapshot({
     dateKey: monthKey,
     generatedAt: now,
@@ -291,8 +263,44 @@ async function main(): Promise<void> {
     maxPosts: feedsConfig.maxPostsPerRanking,
     maxPostsPerAuthor: feedsConfig.maxPostsPerAuthor,
   });
+
+  // 6. Run local ONNX sensitive image detection across all unlabeled top images (deduplicated)
+  await applyLocalSensitiveImageDetection([dailySnapshot, weeklySnapshot, monthlySnapshot]);
+
+  // 7. Write validated snapshots and update archive index
+  writeSnapshotValidated(dailyPath, dailySnapshot);
+  const todayArchivePath = path.join(ARCHIVE_DIR, `${todayKey}.json`);
+  writeSnapshotValidated(todayArchivePath, dailySnapshot);
+  printSummary('daily', dailySnapshot);
+
+  writeSnapshotValidated(weeklyPath, weeklySnapshot);
+  printSummary('weekly', weeklySnapshot);
+
   writeSnapshotValidated(monthlyPath, monthlySnapshot);
   printSummary('monthly', monthlySnapshot);
+
+  const allArchives = loadRealArchives();
+  const cutoffDate = new Date(now.getTime() - feedsConfig.archiveRetentionDays * 24 * 60 * 60 * 1000);
+  const cutoffKey = formatDateKeyJST(cutoffDate);
+
+  const retainedArchives: Array<{ dateKey: string; filePath: string; snapshot: RankingSnapshot }> = [];
+  for (const arc of allArchives) {
+    if (arc.dateKey < cutoffKey) {
+      fs.rmSync(arc.filePath, { force: true });
+      console.log(`[archive] Pruned old archive: ${arc.dateKey}`);
+      continue;
+    }
+    retainedArchives.push(arc);
+  }
+
+  const archiveIndex: ArchiveEntry[] = retainedArchives.map((arc, idx) =>
+    buildArchiveEntry(arc.dateKey, arc.snapshot, idx === 0 && arc.dateKey === todayKey)
+  );
+  fs.writeFileSync(
+    path.join(ARCHIVE_DIR, 'index.json'),
+    `${JSON.stringify(archiveIndex, null, 2)}\n`,
+    'utf-8'
+  );
 
   console.log('[collect] All ranking snapshots generated and validated successfully.');
 }

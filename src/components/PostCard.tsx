@@ -12,6 +12,8 @@ const LABEL_TEXT_MAP: Record<string, string> = {
   suggestive: 'きわどい表現',
   spoiler: 'ネタバレ注意',
   'sensitive-content': 'センシティブな画像',
+  'auto-sexual': '性的な表現（自動判定）',
+  'auto-suggestive': 'きわどい表現（自動判定）',
 };
 
 function formatModerationLabels(labels: string[]): string {
@@ -110,7 +112,7 @@ function PostMediaFrame({
           loading={compact ? 'lazy' : undefined}
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
-          className="pointer-events-none h-full w-full scale-110 object-cover brightness-75 blur-2xl select-none"
+          className="pointer-events-none h-full w-full scale-110 object-cover object-top brightness-75 blur-2xl select-none"
         />
         <div
           className={`absolute inset-0 flex flex-col items-center justify-center bg-slate-950/50 text-center text-white ${
@@ -167,7 +169,7 @@ function PostMediaFrame({
           loading={compact ? 'lazy' : undefined}
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
-          className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.015]"
+          className="h-full w-full object-cover object-top transition-transform duration-300 ease-out group-hover:scale-[1.015]"
         />
       </a>
       {isSensitive && (
@@ -377,7 +379,7 @@ export function PostCard({ post, variant }: PostCardProps) {
           </div>
 
           {post.media && (
-            <div className="flex flex-col justify-center lg:col-span-6">
+            <div className="flex flex-col justify-start lg:col-span-6">
               <PostMediaFrame
                 media={post.media}
                 href={post.url}
