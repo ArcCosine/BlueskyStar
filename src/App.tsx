@@ -121,7 +121,6 @@ export default function App() {
     };
   }, [snapshot]);
 
-  const maxLikes = summary?.topLikes ?? 1;
   const leadPost =
     !hasActiveFilter && filteredPosts.length > 0 ? filteredPosts[0] : null;
   const featuredPosts =
@@ -328,7 +327,7 @@ export default function App() {
             ) : (
               <div className="space-y-8">
                 {leadPost && (
-                  <PostCard post={leadPost} variant="lead" maxLikes={maxLikes} />
+                  <PostCard post={leadPost} variant="lead" />
                 )}
 
                 {featuredPosts.length > 0 && (
@@ -338,7 +337,6 @@ export default function App() {
                         key={post.uri}
                         post={post}
                         variant="featured"
-                        maxLikes={maxLikes}
                       />
                     ))}
                   </div>
@@ -352,9 +350,6 @@ export default function App() {
                           ? `絞り込み結果（${filteredPosts.length}件）`
                           : '4位以下のランキング'}
                       </span>
-                      <span className="hidden md:inline">
-                        バーの長さは1位（{formatNumber(maxLikes)} いいね）比
-                      </span>
                     </div>
                     <div>
                       {listPosts.map((post) => (
@@ -362,7 +357,6 @@ export default function App() {
                           key={post.uri}
                           post={post}
                           variant="row"
-                          maxLikes={maxLikes}
                         />
                       ))}
                     </div>
@@ -375,19 +369,8 @@ export default function App() {
       </main>
 
       <footer className="mt-16 border-t border-slate-200 bg-slate-50/50">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="font-display-num font-semibold text-slate-800">
-              BskyStar
-            </span>
-            <span aria-hidden="true">·</span>
-            <span>
-              {snapshot?.meta.isSampleData
-                ? '表示中の投稿はサンプルデータです'
-                : '日本語圏のBluesky人気ポストを毎日自動集計（いいね数順）'}
-            </span>
-          </div>
-          <p className="text-slate-500">
+        <div className="mx-auto flex max-w-6xl items-center justify-center px-4 py-6 text-xs text-slate-500 sm:px-6">
+          <p>
             &copy; 2027{' '}
             <a
               href="https://bsky.app/profile/tunsns.net"

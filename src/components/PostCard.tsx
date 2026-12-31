@@ -1,7 +1,25 @@
 import { useState } from 'react';
 import type { PostAuthor, PostMedia, RankingPost } from '../types/ranking';
 import { formatNumber, formatTimeJST, getRankDelta } from '../utils/format';
-import { Eye, Heart, ImageOff, MessageSquare, Play, Repeat2 } from 'lucide-react';
+import { Eye, EyeOff, Heart, ImageOff, MessageSquare, Play, Repeat2 } from 'lucide-react';
+
+const LABEL_TEXT_MAP: Record<string, string> = {
+  porn: '成人向けコンテンツ',
+  sexual: '性的な表現',
+  'sexual-figurative': 'きわどい表現',
+  nudity: 'ヌード表現',
+  'graphic-media': '刺激の強い画像',
+  suggestive: 'きわどい表現',
+  spoiler: 'ネタバレ注意',
+  'sensitive-content': 'センシティブな画像',
+};
+
+function formatModerationLabels(labels: string[]): string {
+  const unique = Array.from(
+    new Set(labels.map((l) => LABEL_TEXT_MAP[l.toLowerCase()] ?? l))
+  );
+  return unique.join('・');
+}
 
 interface AuthorAvatarProps {
   author: PostAuthor;
@@ -39,6 +57,7 @@ interface PostMediaFrameProps {
   media: PostMedia;
   href: string;
   aspectClass: string;
+  sensitiveLabels?: string[];
   compact?: boolean;
 }
 
@@ -46,12 +65,17 @@ function PostMediaFrame({
   media,
   href,
   aspectClass,
+  sensitiveLabels = [],
   compact = false,
 }: PostMediaFrameProps) {
   const { url, alt, imageCount, type } = media;
   const [failed, setFailed] = useState(false);
+  const [revealed, setRevealed] = useState(false);
   const hasMultiple = typeof imageCount === 'number' && imageCount > 1;
   const isVideo = type === 'video';
+  const isSensitive = sensitiveLabels.length > 0;
+  const isBlurred = isSensitive && !revealed;
+  const labelSummary = formatModerationLabels(sensitiveLabels);
 
   if (failed) {
     return (
@@ -74,31 +98,93 @@ function PostMediaFrame({
     );
   }
 
+  if (isBlurred) {
+    return (
+      <div
+        className={`relative overflow-hidden rounded-lg border border-slate-200/80 bg-slate-900 ${aspectClass}`}
+      >
+        <img
+          src={url}
+          alt=""
+          aria-hidden="true"
+          loading={compact ? 'lazy' : undefined}
+          referrerPolicy="no-referrer"
+          onError={() => setFailed(true)}
+          className="pointer-events-none h-full w-full scale-110 object-cover brightness-75 blur-2xl select-none"
+        />
+        <div
+          className={`absolute inset-0 flex flex-col items-center justify-center bg-slate-950/50 text-center text-white ${
+            compact ? 'gap-1.5 p-2' : 'gap-2.5 p-4'
+          }`}
+        >
+          <EyeOff
+            className={compact ? 'h-4 w-4 text-white/90' : 'h-5 w-5 text-white/90'}
+            aria-hidden="true"
+          />
+          <div className="space-y-0.5">
+            <p className={compact ? 'text-[11px] font-semibold leading-tight' : 'text-xs font-semibold sm:text-sm'}>
+              {compact ? 'センシティブ' : 'センシティブな画像'}
+            </p>
+            {!compact && (
+              <p className="text-[11px] text-white/80">{labelSummary}</p>
+            )}
+          </div>
+          <button
+            type="button"
+            onClick={() => setRevealed(true)}
+            className={`inline-flex cursor-pointer items-center gap-1 rounded border border-white/40 bg-slate-900/75 font-medium text-white backdrop-blur-xs transition-colors hover:border-white/70 hover:bg-slate-900/90 ${
+              compact ? 'px-2 py-0.5 text-[10px]' : 'px-3 py-1.5 text-xs'
+            }`}
+          >
+            <Eye className={compact ? 'h-2.5 w-2.5' : 'h-3.5 w-3.5'} aria-hidden="true" />
+            表示する
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={
-        isVideo
-          ? `${alt}（動画・Blueskyで開く）`
-          : hasMultiple
-            ? `${alt}（全${imageCount}枚・Blueskyで開く）`
-            : `${alt}（Blueskyで開く）`
-      }
-      className={`relative block overflow-hidden rounded-lg border border-slate-200/80 bg-slate-100 ${aspectClass}`}
+    <div
+      className={`relative overflow-hidden rounded-lg border border-slate-200/80 bg-slate-100 ${aspectClass}`}
     >
-      <img
-        src={url}
-        alt={alt}
-        loading={compact ? 'lazy' : undefined}
-        referrerPolicy="no-referrer"
-        onError={() => setFailed(true)}
-        className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.015]"
-      />
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={
+          isVideo
+            ? `${alt}（動画・Blueskyで開く）`
+            : hasMultiple
+              ? `${alt}（全${imageCount}枚・Blueskyで開く）`
+              : `${alt}（Blueskyで開く）`
+        }
+        className="block h-full w-full"
+      >
+        <img
+          src={url}
+          alt={alt}
+          loading={compact ? 'lazy' : undefined}
+          referrerPolicy="no-referrer"
+          onError={() => setFailed(true)}
+          className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.015]"
+        />
+      </a>
+      {isSensitive && (
+        <button
+          type="button"
+          onClick={() => setRevealed(false)}
+          className={`absolute top-1.5 right-1.5 inline-flex cursor-pointer items-center gap-1 rounded bg-slate-900/75 font-medium text-white backdrop-blur-[2px] transition-colors hover:bg-slate-900/95 ${
+            compact ? 'px-1.5 py-0.5 text-[10px]' : 'top-2.5 right-2.5 px-2 py-1 text-[11px]'
+          }`}
+        >
+          <EyeOff className={compact ? 'h-2.5 w-2.5' : 'h-3 w-3'} aria-hidden="true" />
+          隠す
+        </button>
+      )}
       {isVideo && (
         <span
-          className={`absolute inline-flex items-center gap-1 rounded bg-slate-900/75 font-medium text-white backdrop-blur-[2px] ${
+          className={`pointer-events-none absolute inline-flex items-center gap-1 rounded bg-slate-900/75 font-medium text-white backdrop-blur-[2px] ${
             compact
               ? 'left-1.5 bottom-1.5 px-1.5 py-0.5 text-[10px] leading-none'
               : 'left-2.5 bottom-2.5 px-2 py-0.5 text-[11px] leading-tight'
@@ -110,7 +196,7 @@ function PostMediaFrame({
       )}
       {hasMultiple && (
         <span
-          className={`absolute rounded bg-slate-900/75 font-mono font-medium text-white tabular-nums backdrop-blur-[2px] ${
+          className={`pointer-events-none absolute rounded bg-slate-900/75 font-mono font-medium text-white tabular-nums backdrop-blur-[2px] ${
             compact
               ? 'right-1.5 bottom-1.5 px-1.5 py-0.5 text-[10px] leading-none'
               : 'right-2.5 bottom-2.5 px-2 py-0.5 text-[11px] leading-tight'
@@ -119,7 +205,7 @@ function PostMediaFrame({
           1 / {imageCount}
         </span>
       )}
-    </a>
+    </div>
   );
 }
 
@@ -131,7 +217,6 @@ function getRankAccent(rank: number) {
       badgeTextClass: 'text-red-700',
       borderTopClass: 'border-t-[3px] border-t-red-600 border-x border-b border-red-200/80',
       surfaceClass: 'bg-red-50/35 hover:border-red-300',
-      barClass: 'bg-red-600',
       heartClass: 'fill-red-600 text-red-600',
     };
   }
@@ -142,7 +227,6 @@ function getRankAccent(rank: number) {
       badgeTextClass: 'text-orange-700',
       borderTopClass: 'border-t-[3px] border-t-orange-600 border-x border-b border-orange-200/80',
       surfaceClass: 'bg-orange-50/30 hover:border-orange-300',
-      barClass: 'bg-orange-500',
       heartClass: 'fill-red-500 text-red-500',
     };
   }
@@ -153,7 +237,6 @@ function getRankAccent(rank: number) {
       badgeTextClass: 'text-amber-800',
       borderTopClass: 'border-t-[3px] border-t-amber-600 border-x border-b border-amber-200/80',
       surfaceClass: 'bg-amber-50/30 hover:border-amber-300',
-      barClass: 'bg-amber-600',
       heartClass: 'fill-red-500 text-red-500',
     };
   }
@@ -163,7 +246,6 @@ function getRankAccent(rank: number) {
     badgeTextClass: 'text-slate-600',
     borderTopClass: 'border border-slate-200',
     surfaceClass: 'bg-white hover:border-slate-300',
-    barClass: 'bg-red-500/80',
     heartClass: 'fill-red-500 text-red-500',
   };
 }
@@ -171,18 +253,16 @@ function getRankAccent(rank: number) {
 interface PostCardProps {
   post: RankingPost;
   variant: 'lead' | 'featured' | 'row';
-  maxLikes: number;
 }
 
-export function PostCard({ post, variant, maxLikes }: PostCardProps) {
-  const hasSpoiler = post.labels.length > 0;
-  const [revealed, setRevealed] = useState(false);
+export function PostCard({ post, variant }: PostCardProps) {
+  const hasLabels = post.labels.length > 0;
+  const hasSpoilerLabel = post.labels.some((l) => l.toLowerCase() === 'spoiler');
+  const shouldHideText = hasLabels && (hasSpoilerLabel || !post.media);
+  const [textRevealed, setTextRevealed] = useState(false);
   const delta = getRankDelta(post.rank, post.previousRank);
   const accent = getRankAccent(post.rank);
-  const likeRatio = Math.max(
-    4,
-    Math.min(100, Math.round((post.metrics.likeCount / Math.max(maxLikes, 1)) * 100))
-  );
+  const labelSummary = formatModerationLabels(post.labels);
 
   const deltaClass =
     delta.tone === 'up'
@@ -193,7 +273,7 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
           ? 'text-slate-500'
           : 'text-slate-400';
 
-  const isObscured = hasSpoiler && !revealed;
+  const isTextObscured = shouldHideText && !textRevealed;
 
   if (variant === 'lead') {
     return (
@@ -221,9 +301,19 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
                 <span className="font-mono text-xs text-slate-500 tabular-nums">
                   {formatTimeJST(post.createdAt)}
                 </span>
+                {hasLabels && (
+                  <>
+                    <span className="text-slate-300" aria-hidden="true">
+                      ·
+                    </span>
+                    <span className="text-xs font-medium text-amber-800">
+                      {labelSummary}
+                    </span>
+                  </>
+                )}
               </div>
 
-              <div className="space-y-2 border-y border-red-200/70 py-3.5">
+              <div className="border-y border-red-200/70 py-3.5">
                 <div className="flex flex-wrap items-baseline justify-between gap-3">
                   <div className="flex items-baseline gap-2">
                     <Heart className={`h-6 w-6 translate-y-0.5 ${accent.heartClass}`} aria-hidden="true" />
@@ -245,22 +335,16 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
                     </span>
                   </div>
                 </div>
-                <div className="h-2 w-full overflow-hidden rounded-full bg-red-100/90">
-                  <div
-                    className={`h-full rounded-full ${accent.barClass}`}
-                    style={{ width: `${likeRatio}%` }}
-                  />
-                </div>
               </div>
 
-              {isObscured ? (
+              {isTextObscured ? (
                 <div className="flex flex-col items-start gap-3 rounded-lg border border-slate-200 bg-white p-5">
                   <p className="text-sm text-slate-600">
-                    モデレーションラベル（{post.labels.join(', ')}）が付いているため本文を折りたたんでいます。
+                    モデレーションラベル（{labelSummary}）が付いているため本文を折りたたんでいます。
                   </p>
                   <button
                     type="button"
-                    onClick={() => setRevealed(true)}
+                    onClick={() => setTextRevealed(true)}
                     className="inline-flex cursor-pointer items-center gap-1.5 rounded border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50"
                   >
                     <Eye className="h-3.5 w-3.5" aria-hidden="true" />
@@ -297,6 +381,7 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
               <PostMediaFrame
                 media={post.media}
                 href={post.url}
+                sensitiveLabels={post.labels}
                 aspectClass="aspect-[16/10] lg:h-full"
               />
             </div>
@@ -309,8 +394,6 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
   if (variant === 'featured') {
     const subDivider =
       post.rank === 2 ? 'border-orange-200/70' : post.rank === 3 ? 'border-amber-200/70' : 'border-slate-100';
-    const barBg =
-      post.rank === 2 ? 'bg-orange-100/90' : post.rank === 3 ? 'bg-amber-100/90' : 'bg-slate-100';
     const likeTextColor =
       post.rank === 2 ? 'text-orange-700' : post.rank === 3 ? 'text-amber-800' : 'text-red-600';
 
@@ -318,7 +401,7 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
       <article className={`group flex h-full flex-col justify-between p-6 transition-colors ${accent.borderTopClass} ${accent.surfaceClass}`}>
         <div className="space-y-4">
           <div className="flex items-baseline justify-between gap-3">
-            <div className="flex items-baseline gap-2.5">
+            <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
               <span className={`font-display-num text-4xl font-bold tracking-tight ${accent.numClass}`}>
                 {String(post.rank).padStart(2, '0')}
               </span>
@@ -332,13 +415,23 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
                 ·
               </span>
               <span className="text-xs text-slate-500">{post.category}</span>
+              {hasLabels && (
+                <>
+                  <span className="text-slate-300" aria-hidden="true">
+                    ·
+                  </span>
+                  <span className="text-xs font-medium text-amber-800">
+                    {labelSummary}
+                  </span>
+                </>
+              )}
             </div>
             <span className="font-mono text-xs text-slate-500 tabular-nums whitespace-nowrap">
               {formatTimeJST(post.createdAt)}
             </span>
           </div>
 
-          <div className={`space-y-1.5 border-y py-2.5 ${subDivider}`}>
+          <div className={`border-y py-2.5 ${subDivider}`}>
             <div className="flex items-baseline justify-between gap-2">
               <div className="flex items-baseline gap-1.5">
                 <Heart className={`h-4 w-4 translate-y-0.5 ${accent.heartClass}`} aria-hidden="true" />
@@ -353,16 +446,10 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
                   {formatNumber(post.metrics.repostCount)}
                 </span>
                 <span className="inline-flex items-center gap-1">
-                  <MessageSquare className="h-3 w-3 text-slate-400" aria-hidden="true" />
+                  <MessageSquare className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />
                   {formatNumber(post.metrics.replyCount)}
                 </span>
               </div>
-            </div>
-            <div className={`h-1.5 w-full overflow-hidden rounded-full ${barBg}`}>
-              <div
-                className={`h-full rounded-full ${accent.barClass}`}
-                style={{ width: `${likeRatio}%` }}
-              />
             </div>
           </div>
 
@@ -370,18 +457,19 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
             <PostMediaFrame
               media={post.media}
               href={post.url}
+              sensitiveLabels={post.labels}
               aspectClass="aspect-[4/3]"
             />
           )}
 
-          {isObscured ? (
+          {isTextObscured ? (
             <div className="flex flex-col items-start gap-2.5 rounded-lg border border-slate-200 bg-slate-50 p-4">
               <p className="text-xs text-slate-600">
-                ラベル（{post.labels.join(', ')}）のため非表示中
+                ラベル（{labelSummary}）のため非表示中
               </p>
               <button
                 type="button"
-                onClick={() => setRevealed(true)}
+                onClick={() => setTextRevealed(true)}
                 className="inline-flex cursor-pointer items-center gap-1 rounded border border-slate-300 bg-white px-2.5 py-1 text-xs font-medium text-slate-800 hover:bg-slate-50"
               >
                 <Eye className="h-3 w-3" aria-hidden="true" />
@@ -453,26 +541,26 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
               ·
             </span>
             <span className="font-mono tabular-nums">{formatTimeJST(post.createdAt)}</span>
-            {hasSpoiler && (
+            {hasLabels && (
               <>
                 <span className="text-slate-300" aria-hidden="true">
                   ·
                 </span>
                 <span className="font-medium text-amber-800">
-                  ラベル: {post.labels.join(', ')}
+                  {labelSummary}
                 </span>
               </>
             )}
           </div>
 
-          {isObscured ? (
+          {isTextObscured ? (
             <div className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-slate-200 bg-slate-50 px-3.5 py-2.5">
               <span className="text-xs text-slate-600">
-                モデレーションラベル（{post.labels.join(', ')}）のため本文を折りたたんでいます。
+                モデレーションラベル（{labelSummary}）のため本文を折りたたんでいます。
               </span>
               <button
                 type="button"
-                onClick={() => setRevealed(true)}
+                onClick={() => setTextRevealed(true)}
                 className="inline-flex cursor-pointer items-center gap-1 rounded border border-slate-300 bg-white px-2.5 py-1 text-xs font-medium text-slate-800 hover:bg-slate-50"
               >
                 <Eye className="h-3 w-3" aria-hidden="true" />
@@ -496,6 +584,7 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
             <PostMediaFrame
               media={post.media}
               href={post.url}
+              sensitiveLabels={post.labels}
               aspectClass="aspect-[4/3]"
               compact
             />
@@ -521,12 +610,6 @@ export function PostCard({ post, variant, maxLikes }: PostCardProps) {
                 {formatNumber(post.metrics.replyCount)}
               </span>
             </div>
-          </div>
-          <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-100 md:max-w-[148px]">
-            <div
-              className={`h-full rounded-full ${accent.barClass}`}
-              style={{ width: `${likeRatio}%` }}
-            />
           </div>
         </div>
       </div>

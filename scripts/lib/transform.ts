@@ -19,12 +19,10 @@ export interface RawCandidate {
   categoryHint: PostCategory | null;
 }
 
+// Hard-exclude policy/safety/spam labels from appearing in rankings at all.
+// Sensitive media labels (porn, sexual, sexual-figurative, nudity, graphic-media, suggestive, spoiler)
+// are retained in `post.labels` so the frontend blurs the media with a warning overlay.
 const HARD_EXCLUDE_LABELS = new Set([
-  'porn',
-  'sexual',
-  'nudity',
-  'sexual-figurative',
-  'graphic-media',
   'gore',
   'spam',
   'intolerant',
@@ -35,6 +33,16 @@ const HARD_EXCLUDE_LABELS = new Set([
   '!takedown',
   '!no-unauthenticated',
 ]);
+
+const SENSITIVE_TEXT_PATTERNS: RegExp[] = [
+  /(?:^|[^a-z0-9])r-?18g?(?:$|[^a-z0-9])/i,
+  /(?:^|[^a-z0-9])nsfw(?:$|[^a-z0-9])/i,
+  /閲覧注意/,
+  /センシティブ/,
+  /微エロ/,
+  /エロ絵/,
+  /逆バニー/,
+];
 
 const AVATAR_TONES = [
   'bg-slate-800 text-white',
@@ -133,7 +141,20 @@ export function extractMedia(embed?: BskyEmbedView): PostMedia | undefined {
   return undefined;
 }
 
-function collectLabels(post: BskyPostView): { excluded: boolean; visibleLabels: string[] } {
+function hasSensitiveTextHint(post: BskyPostView): boolean {
+  const parts: string[] = [post.record.text ?? ''];
+  for (const facet of post.record.facets ?? []) {
+    for (const feature of facet.features ?? []) {
+      if (feature.$type === 'app.bsky.richtext.facet#tag' && feature.tag) {
+        parts.push(feature.tag);
+      }
+    }
+  }
+  const combined = parts.join(' ');
+  return SENSITIVE_TEXT_PATTERNS.some((re) => re.test(combined));
+}
+
+function collectLabels(post: BskyPostView, hasMedia: boolean): { excluded: boolean; visibleLabels: string[] } {
   const activeLabels = new Set<string>();
 
   for (const label of [...(post.labels ?? []), ...(post.author.labels ?? [])]) {
@@ -158,6 +179,9 @@ function collectLabels(post: BskyPostView): { excluded: boolean; visibleLabels: 
   }
 
   const visibleLabels = Array.from(activeLabels).filter((val) => !val.startsWith('!'));
+  if (hasMedia && visibleLabels.length === 0 && hasSensitiveTextHint(post)) {
+    visibleLabels.push('sensitive-content');
+  }
   return { excluded: false, visibleLabels };
 }
 
@@ -283,8 +307,9 @@ export function buildRankingSnapshot(options: BuildSnapshotOptions): RankingSnap
       continue;
     }
 
-    // 2. Moderation label check
-    const labelCheck = collectLabels(post);
+    // 2. Media + Moderation label check
+    const media = extractMedia(post.embed);
+    const labelCheck = collectLabels(post, Boolean(media));
     if (labelCheck.excluded) {
       exclusions.excludedByLabel += 1;
       continue;
@@ -296,8 +321,7 @@ export function buildRankingSnapshot(options: BuildSnapshotOptions): RankingSnap
       continue;
     }
 
-    // 4. Media + Language check
-    const media = extractMedia(post.embed);
+    // 4. Language check
     if (!isJapanesePost(post, Boolean(media))) {
       exclusions.excludedByLang += 1;
       continue;

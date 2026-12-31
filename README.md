@@ -7,7 +7,7 @@
 
 - **データ収集 (`scripts/collect.ts`)**:
   - `scripts/config/feeds.json` に定義された複数の日本語人気フィードから `app.bsky.feed.getFeed` で候補投稿を収集
-  - 日本語判定・モデレーションラベル除外・重複排除・オプトアウト除外を実施
+  - 日本語判定・重複排除・オプトアウト除外に加え、Bluesky 公式ラベラー（`atproto-accept-labelers`）のモデレーションラベルを取得して規約違反投稿の除外やセンシティブ画像のぼかし表示に対応
   - いいね数順（同数時はリポスト数→新着順）で日次・週次・月次の上位30件を生成し、`public/data/` と `public/data/archive/` に保存
   - 週次・月次は過去アーカイブの候補を `app.bsky.feed.getPosts` で最新メトリクスに更新して集計
 - **完全ルールベース分類 (`scripts/lib/classify.ts`, `scripts/config/categories.json`)**:

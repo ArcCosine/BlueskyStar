@@ -91,6 +91,7 @@ interface GetPostsResponse {
 }
 
 const PUBLIC_API_BASE = 'https://public.api.bsky.app';
+const BSKY_OFFICIAL_LABELER_DID = 'did:plc:ar7c4by46qjdydhdevvrndac';
 const USER_AGENT = 'BskyStar-Collector/1.0 (+https://github.com/ArcCosine/BlueskyStar)';
 const REQUEST_TIMEOUT_MS = 15_000;
 const MAX_RETRIES = 3;
@@ -107,6 +108,7 @@ async function fetchJsonWithRetry<T>(url: string, headers: Record<string, string
         headers: {
           Accept: 'application/json',
           'User-Agent': USER_AGENT,
+          'atproto-accept-labelers': BSKY_OFFICIAL_LABELER_DID,
           ...headers,
         },
         signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
