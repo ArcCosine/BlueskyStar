@@ -1,4 +1,4 @@
-export type PostCategory = '日常' | '技術' | '写真' | 'エンタメ' | 'くらし';
+export type PostCategory = '暮らし' | '写真' | 'エンタメ';
 
 export interface PostAuthor {
   did: string;

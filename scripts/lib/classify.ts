@@ -3,8 +3,6 @@ import path from 'path';
 import type { PostCategory, PostMedia } from '../../src/types/ranking';
 import type { BskyEmbedView, BskyPostView } from './bsky';
 
-type RuleCategory = Exclude<PostCategory, '日常'>;
-
 interface CategoryRuleEntry {
   hashtags: string[];
   domains: string[];
@@ -23,13 +21,13 @@ interface CategoriesConfig {
   };
   priority: PostCategory[];
   photoHintKeywords: string[];
-  categories: Record<RuleCategory, CategoryRuleEntry>;
+  categories: Record<PostCategory, CategoryRuleEntry>;
 }
 
 const CONFIG_PATH = path.resolve(process.cwd(), 'scripts/config/categories.json');
 const config = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf-8')) as CategoriesConfig;
 
-const RULE_CATEGORIES: RuleCategory[] = ['技術', '写真', 'エンタメ', 'くらし'];
+const ALL_CATEGORIES: PostCategory[] = ['暮らし', '写真', 'エンタメ'];
 const ASCII_WORD_RE = /^[a-z0-9._+-]+$/i;
 
 function escapeRegExp(str: string): string {
@@ -130,21 +128,21 @@ export function classifyPost(
   const hashtags = extractHashtags(post);
   const domains = extractDomains(post);
 
-  const points: Record<RuleCategory, number> = {
-    技術: 0,
+  const points: Record<PostCategory, number> = {
+    暮らし: 0,
     写真: 0,
     エンタメ: 0,
-    くらし: 0,
   };
 
   // 1. Source feed hint
-  if (categoryHint && categoryHint !== '日常') {
+  if (categoryHint) {
     points[categoryHint] += config.weights.feedHint;
   }
 
   // 2. Hashtags, external link domains, and text/alt keywords
-  for (const cat of RULE_CATEGORIES) {
+  for (const cat of ALL_CATEGORIES) {
     const rule = config.categories[cat];
+    if (!rule) continue;
 
     for (const tag of rule.hashtags) {
       if (hashtags.has(tag.toLowerCase())) {
@@ -180,8 +178,7 @@ export function classifyPost(
     const hasPhotoHint = config.photoHintKeywords.some((kw) =>
       matchesKeyword(combinedLower, kw)
     );
-    const hasOtherTopicSignal =
-      points['技術'] > 0 || points['エンタメ'] > 0 || points['くらし'] > 0;
+    const hasOtherTopicSignal = points['エンタメ'] > 0 || points['暮らし'] > 0;
     const hasMeaningfulAlt = altText.trim().length > 0 && altText !== '添付画像';
     const isShortCaption = text.trim().length <= 80;
 
@@ -192,12 +189,11 @@ export function classifyPost(
     }
   }
 
-  // 4. Select best category meeting threshold with deterministic tie-breaker
-  let bestCategory: PostCategory = '日常';
+  // 4. Select best category meeting threshold with deterministic tie-breaker (default: 暮らし)
+  let bestCategory: PostCategory = '暮らし';
   let bestPoints = config.threshold - 1;
 
   for (const cat of config.priority) {
-    if (cat === '日常') continue;
     const score = points[cat];
     if (score >= config.threshold && score > bestPoints) {
       bestPoints = score;
