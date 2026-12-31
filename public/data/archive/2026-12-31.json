@@ -2,9 +2,9 @@
   "meta": {
     "schemaVersion": "1.1.0",
     "date": "2026-12-31",
-    "generatedAt": "2026-12-31T15:17:46+09:00",
-    "windowStart": "2026-12-30T15:17:46+09:00",
-    "windowEnd": "2026-12-31T15:17:46+09:00",
+    "generatedAt": "2026-12-31T16:01:53+09:00",
+    "windowStart": "2026-12-30T16:01:53+09:00",
+    "windowEnd": "2026-12-31T16:01:53+09:00",
     "region": "ja",
     "isSampleData": false,
     "sourceFeeds": [
@@ -20,10 +20,10 @@
       "Web技術（日本語）"
     ],
     "exclusions": {
-      "totalScanned": 2663,
-      "excludedByLabel": 687,
-      "excludedByLang": 99,
-      "excludedByDuplicate": 632,
+      "totalScanned": 2701,
+      "excludedByLabel": 709,
+      "excludedByLang": 16,
+      "excludedByDuplicate": 684,
       "excludedByOptOut": 0
     }
   },
@@ -52,8 +52,8 @@
       "sourceFeed": "JP+Image+Hot",
       "labels": [],
       "metrics": {
-        "likeCount": 2071,
-        "repostCount": 407,
+        "likeCount": 2078,
+        "repostCount": 408,
         "replyCount": 12,
         "quoteCount": 4
       },
@@ -85,13 +85,13 @@
         "ja"
       ],
       "category": "エンタメ",
-      "sourceFeed": "Japanese Super Hot",
+      "sourceFeed": "JP+Illust+Hot",
       "labels": [
         "sexual-figurative"
       ],
       "metrics": {
-        "likeCount": 1589,
-        "repostCount": 347,
+        "likeCount": 1596,
+        "repostCount": 348,
         "replyCount": 5,
         "quoteCount": 0
       },
@@ -128,8 +128,8 @@
         "auto-suggestive"
       ],
       "metrics": {
-        "likeCount": 1297,
-        "repostCount": 298,
+        "likeCount": 1319,
+        "repostCount": 300,
         "replyCount": 5,
         "quoteCount": 0
       },
@@ -142,7 +142,7 @@
     },
     {
       "rank": 4,
-      "previousRank": 5,
+      "previousRank": 4,
       "uri": "at://did:plc:5ysft3tkkncrn3xohxwqybxl/app.bsky.feed.post/3n5whzftym224",
       "cid": "bafyreic5mesgcmabr26mjhf2zmll2632o4z4dgdvf2gknrtkm5cwicaf34",
       "url": "https://bsky.app/profile/unicouniuni3.bsky.social/post/3n5whzftym224",
@@ -164,10 +164,10 @@
       "sourceFeed": "JPトレンド",
       "labels": [],
       "metrics": {
-        "likeCount": 1159,
-        "repostCount": 265,
+        "likeCount": 1202,
+        "repostCount": 268,
         "replyCount": 7,
-        "quoteCount": 1
+        "quoteCount": 2
       },
       "media": {
         "type": "video",
@@ -178,7 +178,7 @@
     },
     {
       "rank": 5,
-      "previousRank": 4,
+      "previousRank": 5,
       "uri": "at://did:plc:emt3p4o44z7joo4cdxfgkdb6/app.bsky.feed.post/3n5vepq5kns2z",
       "cid": "bafyreib4r6gdhgnbh5nb7anmvxebvz5d7a7cvesyf6x2rlwgkkttauumje",
       "url": "https://bsky.app/profile/m-kaeru.bsky.social/post/3n5vepq5kns2z",
@@ -200,8 +200,8 @@
       "sourceFeed": "JP+Illust+Hot",
       "labels": [],
       "metrics": {
-        "likeCount": 1155,
-        "repostCount": 249,
+        "likeCount": 1161,
+        "repostCount": 250,
         "replyCount": 2,
         "quoteCount": 0
       },
@@ -236,8 +236,8 @@
       "sourceFeed": "Japanese Super Hot",
       "labels": [],
       "metrics": {
-        "likeCount": 1057,
-        "repostCount": 167,
+        "likeCount": 1064,
+        "repostCount": 168,
         "replyCount": 20,
         "quoteCount": 13
       },
@@ -274,8 +274,8 @@
         "auto-sexual"
       ],
       "metrics": {
-        "likeCount": 1010,
-        "repostCount": 202,
+        "likeCount": 1014,
+        "repostCount": 203,
         "replyCount": 4,
         "quoteCount": 0
       },
@@ -312,8 +312,8 @@
         "sexual"
       ],
       "metrics": {
-        "likeCount": 905,
-        "repostCount": 135,
+        "likeCount": 929,
+        "repostCount": 137,
         "replyCount": 4,
         "quoteCount": 0
       },
@@ -349,8 +349,8 @@
       "sourceFeed": "Discover (ja)",
       "labels": [],
       "metrics": {
-        "likeCount": 848,
-        "repostCount": 400,
+        "likeCount": 860,
+        "repostCount": 406,
         "replyCount": 0,
         "quoteCount": 1
       },
@@ -385,8 +385,8 @@
       "sourceFeed": "Discover (ja)",
       "labels": [],
       "metrics": {
-        "likeCount": 831,
-        "repostCount": 154,
+        "likeCount": 837,
+        "repostCount": 156,
         "replyCount": 8,
         "quoteCount": 6
       },
@@ -421,8 +421,8 @@
       "sourceFeed": "Japanese Super Hot",
       "labels": [],
       "metrics": {
-        "likeCount": 756,
-        "repostCount": 196,
+        "likeCount": 770,
+        "repostCount": 201,
         "replyCount": 0,
         "quoteCount": 1
       },
@@ -459,8 +459,8 @@
         "sexual-figurative"
       ],
       "metrics": {
-        "likeCount": 680,
-        "repostCount": 214,
+        "likeCount": 720,
+        "repostCount": 219,
         "replyCount": 3,
         "quoteCount": 0
       },
@@ -473,6 +473,112 @@
     },
     {
       "rank": 13,
+      "previousRank": 19,
+      "uri": "at://did:plc:ifb2fvzasroosikjtg7gwxpv/app.bsky.feed.post/3n5wvp42dbs27",
+      "cid": "bafyreig3syvs5wsclgbsfiwa24uggkvxq6yicfxgilnbts7dpzajqvtpcq",
+      "url": "https://bsky.app/profile/ankochannnn.bsky.social/post/3n5wvp42dbs27",
+      "author": {
+        "did": "did:plc:ifb2fvzasroosikjtg7gwxpv",
+        "handle": "ankochannnn.bsky.social",
+        "displayName": "道端あんこ",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ifb2fvzasroosikjtg7gwxpv/bafkreiejib47gw5s6zvbsohdweld2d2lrnfppqoxgvd6hp6o2k3fftsd4u",
+        "initials": "道",
+        "avatarTone": "bg-[#0B5FD9] text-white"
+      },
+      "text": "（添付画像）",
+      "createdAt": "2026-12-31T14:01:21+09:00",
+      "indexedAt": "2026-12-31T14:01:24+09:00",
+      "langs": [
+        "ja"
+      ],
+      "category": "エンタメ",
+      "sourceFeed": "JPトレンド",
+      "labels": [
+        "auto-sexual"
+      ],
+      "metrics": {
+        "likeCount": 691,
+        "repostCount": 172,
+        "replyCount": 0,
+        "quoteCount": 0
+      },
+      "media": {
+        "type": "image",
+        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ifb2fvzasroosikjtg7gwxpv/bafkreiag2iwljgoeldzvsjja27yquphnxg24e6noh7fnaqd2idvwr33clu",
+        "alt": "添付画像",
+        "aspectRatio": "4/3"
+      }
+    },
+    {
+      "rank": 14,
+      "previousRank": 14,
+      "uri": "at://did:plc:cm5lnuwwdamflkzq365g3xj3/app.bsky.feed.post/3n5vdamp6q22e",
+      "cid": "bafyreihy76cbhkxhtia77bt3dlrqewrwgh627b4hdprctv2loghhvghwae",
+      "url": "https://bsky.app/profile/cotetsu-yamamaka.bsky.social/post/3n5vdamp6q22e",
+      "author": {
+        "did": "did:plc:cm5lnuwwdamflkzq365g3xj3",
+        "handle": "cotetsu-yamamaka.bsky.social",
+        "displayName": "山中虎鉄🐯TeslaCageC109 12/29火曜 西め-49ab",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cm5lnuwwdamflkzq365g3xj3/bafkreidh4a5ykxyo7mfhel42xl6h7gmrs6cvquv5pceldmafeopu2id7ku",
+        "initials": "山",
+        "avatarTone": "bg-teal-900 text-white"
+      },
+      "text": "昔Twitterの方で見かけた、ある方が寝つきが天才的に良いお父さんにコツを聞いた所「自分はこれからふかふかの枯葉を集めた寝床で冬眠をするリスである」と思い込んで寝る、というメソッドが凄い好きである",
+      "createdAt": "2026-12-30T22:58:28+09:00",
+      "indexedAt": "2026-12-30T22:58:29+09:00",
+      "langs": [
+        "ja"
+      ],
+      "category": "暮らし",
+      "sourceFeed": "Discover (ja)",
+      "labels": [],
+      "metrics": {
+        "likeCount": 688,
+        "repostCount": 337,
+        "replyCount": 1,
+        "quoteCount": 0
+      }
+    },
+    {
+      "rank": 15,
+      "previousRank": 15,
+      "uri": "at://did:plc:jgmjfnr5babrvqdf5zug5cu3/app.bsky.feed.post/3n5ushtt5n22m",
+      "cid": "bafyreia5x2hy4qcjrguprdsvtx4tqvehqp4x7qd4pcbjyseqlmozpn7a7e",
+      "url": "https://bsky.app/profile/gund-no9.bsky.social/post/3n5ushtt5n22m",
+      "author": {
+        "did": "did:plc:jgmjfnr5babrvqdf5zug5cu3",
+        "handle": "gund-no9.bsky.social",
+        "displayName": "藻屑9号",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jgmjfnr5babrvqdf5zug5cu3/bafkreig6aaylsdog4pwcuyqcud2itkszohf2au75vyohm2y5esuqxhvhwm",
+        "initials": "藻",
+        "avatarTone": "bg-indigo-900 text-white"
+      },
+      "text": "#木之本桜",
+      "createdAt": "2026-12-30T17:58:17+09:00",
+      "indexedAt": "2026-12-30T17:58:52+09:00",
+      "langs": [
+        "ja"
+      ],
+      "category": "写真",
+      "sourceFeed": "JP+Image+Hot",
+      "labels": [
+        "auto-suggestive"
+      ],
+      "metrics": {
+        "likeCount": 672,
+        "repostCount": 201,
+        "replyCount": 0,
+        "quoteCount": 1
+      },
+      "media": {
+        "type": "image",
+        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jgmjfnr5babrvqdf5zug5cu3/bafkreibmbsppscf64qhc4kgbt5g36q4i3v22o5kuwxiytgmacumroyi4je",
+        "alt": "添付画像",
+        "aspectRatio": "4/3"
+      }
+    },
+    {
+      "rank": 16,
       "previousRank": 13,
       "uri": "at://did:plc:3qa7bvmuuztgo5yggqptuu2d/app.bsky.feed.post/3n5vbvroe2s2w",
       "cid": "bafyreicia6nafrrd3kejebwg5nti3ypc3rrgqafl54coudg2b6ey3fi7ju",
@@ -497,8 +603,8 @@
         "sexual-figurative"
       ],
       "metrics": {
-        "likeCount": 663,
-        "repostCount": 140,
+        "likeCount": 667,
+        "repostCount": 141,
         "replyCount": 1,
         "quoteCount": 0
       },
@@ -510,75 +616,7 @@
       }
     },
     {
-      "rank": 14,
-      "previousRank": 15,
-      "uri": "at://did:plc:cm5lnuwwdamflkzq365g3xj3/app.bsky.feed.post/3n5vdamp6q22e",
-      "cid": "bafyreihy76cbhkxhtia77bt3dlrqewrwgh627b4hdprctv2loghhvghwae",
-      "url": "https://bsky.app/profile/cotetsu-yamamaka.bsky.social/post/3n5vdamp6q22e",
-      "author": {
-        "did": "did:plc:cm5lnuwwdamflkzq365g3xj3",
-        "handle": "cotetsu-yamamaka.bsky.social",
-        "displayName": "山中虎鉄🐯TeslaCageC109 12/29火曜 西め-49ab",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cm5lnuwwdamflkzq365g3xj3/bafkreidh4a5ykxyo7mfhel42xl6h7gmrs6cvquv5pceldmafeopu2id7ku",
-        "initials": "山",
-        "avatarTone": "bg-teal-900 text-white"
-      },
-      "text": "昔Twitterの方で見かけた、ある方が寝つきが天才的に良いお父さんにコツを聞いた所「自分はこれからふかふかの枯葉を集めた寝床で冬眠をするリスである」と思い込んで寝る、というメソッドが凄い好きである",
-      "createdAt": "2026-12-30T22:58:28+09:00",
-      "indexedAt": "2026-12-30T22:58:29+09:00",
-      "langs": [
-        "ja"
-      ],
-      "category": "暮らし",
-      "sourceFeed": "Discover (ja)",
-      "labels": [],
-      "metrics": {
-        "likeCount": 657,
-        "repostCount": 322,
-        "replyCount": 1,
-        "quoteCount": 0
-      }
-    },
-    {
-      "rank": 15,
-      "previousRank": 14,
-      "uri": "at://did:plc:jgmjfnr5babrvqdf5zug5cu3/app.bsky.feed.post/3n5ushtt5n22m",
-      "cid": "bafyreia5x2hy4qcjrguprdsvtx4tqvehqp4x7qd4pcbjyseqlmozpn7a7e",
-      "url": "https://bsky.app/profile/gund-no9.bsky.social/post/3n5ushtt5n22m",
-      "author": {
-        "did": "did:plc:jgmjfnr5babrvqdf5zug5cu3",
-        "handle": "gund-no9.bsky.social",
-        "displayName": "藻屑9号",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jgmjfnr5babrvqdf5zug5cu3/bafkreig6aaylsdog4pwcuyqcud2itkszohf2au75vyohm2y5esuqxhvhwm",
-        "initials": "藻",
-        "avatarTone": "bg-indigo-900 text-white"
-      },
-      "text": "#木之本桜",
-      "createdAt": "2026-12-30T17:58:17+09:00",
-      "indexedAt": "2026-12-30T17:58:52+09:00",
-      "langs": [
-        "ja"
-      ],
-      "category": "写真",
-      "sourceFeed": "JP+Image+Hot",
-      "labels": [
-        "auto-suggestive"
-      ],
-      "metrics": {
-        "likeCount": 657,
-        "repostCount": 195,
-        "replyCount": 0,
-        "quoteCount": 1
-      },
-      "media": {
-        "type": "image",
-        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jgmjfnr5babrvqdf5zug5cu3/bafkreibmbsppscf64qhc4kgbt5g36q4i3v22o5kuwxiytgmacumroyi4je",
-        "alt": "添付画像",
-        "aspectRatio": "4/3"
-      }
-    },
-    {
-      "rank": 16,
+      "rank": 17,
       "previousRank": 16,
       "uri": "at://did:plc:5qyub7daivzzsdozqplgyopf/app.bsky.feed.post/3n5uspumol22p",
       "cid": "bafyreiei6xle7jaano52easaiyurh3a4qbxh2vfbbzkvgt3r6gnn2dxy3q",
@@ -601,7 +639,7 @@
       "sourceFeed": "JP+Image+Hot",
       "labels": [],
       "metrics": {
-        "likeCount": 638,
+        "likeCount": 639,
         "repostCount": 156,
         "replyCount": 3,
         "quoteCount": 0
@@ -614,7 +652,7 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 18,
       "previousRank": 17,
       "uri": "at://did:plc:qy3dmhjayrzk6fy2wwqcvakk/app.bsky.feed.post/3n5usl252bs2j",
       "cid": "bafyreigadiq3hsdpndpbapzzztmg3baaehr4tvefb75wprkb5p7vb3nhry",
@@ -637,9 +675,9 @@
       "sourceFeed": "Japanese Super Hot",
       "labels": [],
       "metrics": {
-        "likeCount": 632,
-        "repostCount": 139,
-        "replyCount": 17,
+        "likeCount": 635,
+        "repostCount": 140,
+        "replyCount": 19,
         "quoteCount": 6
       },
       "media": {
@@ -650,118 +688,8 @@
       }
     },
     {
-      "rank": 18,
-      "previousRank": 18,
-      "uri": "at://did:plc:663ngipfpuf7n35ekg7x5kz5/app.bsky.feed.post/3n5vf3d77os24",
-      "cid": "bafyreiat7mcbfc3ehbexd2hm4ujfvbwkin6petj2xd5xt432cjdhuds3hy",
-      "url": "https://bsky.app/profile/15delicious.bsky.social/post/3n5vf3d77os24",
-      "author": {
-        "did": "did:plc:663ngipfpuf7n35ekg7x5kz5",
-        "handle": "15delicious.bsky.social",
-        "displayName": "やす うらやか",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:663ngipfpuf7n35ekg7x5kz5/bafkreidvhjjbdyl44gs7d6usxljsvi6mnypgazwa2vnqou37vqu5uj7hfq",
-        "initials": "や",
-        "avatarTone": "bg-[#0B5FD9] text-white"
-      },
-      "text": "（添付画像）",
-      "createdAt": "2026-12-30T23:31:18+09:00",
-      "indexedAt": "2026-12-30T23:31:29+09:00",
-      "langs": [
-        "ja"
-      ],
-      "category": "エンタメ",
-      "sourceFeed": "JP+Illust+Hot",
-      "labels": [],
-      "metrics": {
-        "likeCount": 540,
-        "repostCount": 102,
-        "replyCount": 0,
-        "quoteCount": 0
-      },
-      "media": {
-        "type": "image",
-        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:663ngipfpuf7n35ekg7x5kz5/bafkreib7iufgvincvwz2rnyw5af2oigxpenxk7akcqkifxozkq3zobuy7i",
-        "alt": "添付画像",
-        "aspectRatio": "4/3"
-      }
-    },
-    {
       "rank": 19,
-      "previousRank": 25,
-      "uri": "at://did:plc:ifb2fvzasroosikjtg7gwxpv/app.bsky.feed.post/3n5wvp42dbs27",
-      "cid": "bafyreig3syvs5wsclgbsfiwa24uggkvxq6yicfxgilnbts7dpzajqvtpcq",
-      "url": "https://bsky.app/profile/ankochannnn.bsky.social/post/3n5wvp42dbs27",
-      "author": {
-        "did": "did:plc:ifb2fvzasroosikjtg7gwxpv",
-        "handle": "ankochannnn.bsky.social",
-        "displayName": "道端あんこ",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ifb2fvzasroosikjtg7gwxpv/bafkreiejib47gw5s6zvbsohdweld2d2lrnfppqoxgvd6hp6o2k3fftsd4u",
-        "initials": "道",
-        "avatarTone": "bg-[#0B5FD9] text-white"
-      },
-      "text": "（添付画像）",
-      "createdAt": "2026-12-31T14:01:21+09:00",
-      "indexedAt": "2026-12-31T14:01:24+09:00",
-      "langs": [
-        "ja"
-      ],
-      "category": "エンタメ",
-      "sourceFeed": "JPトレンド",
-      "labels": [
-        "auto-sexual"
-      ],
-      "metrics": {
-        "likeCount": 539,
-        "repostCount": 143,
-        "replyCount": 0,
-        "quoteCount": 0
-      },
-      "media": {
-        "type": "image",
-        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ifb2fvzasroosikjtg7gwxpv/bafkreiag2iwljgoeldzvsjja27yquphnxg24e6noh7fnaqd2idvwr33clu",
-        "alt": "添付画像",
-        "aspectRatio": "4/3"
-      }
-    },
-    {
-      "rank": 20,
-      "previousRank": 19,
-      "uri": "at://did:plc:aidzwc65ia4dhljvah7qgvao/app.bsky.feed.post/3n5uumdnq7c2f",
-      "cid": "bafyreicxljjmvybf2jyrmionbjdbcxvzt2hhwiecj7gkglp5wsc7srgwuy",
-      "url": "https://bsky.app/profile/qooo003.bsky.social/post/3n5uumdnq7c2f",
-      "author": {
-        "did": "did:plc:aidzwc65ia4dhljvah7qgvao",
-        "handle": "qooo003.bsky.social",
-        "displayName": "淵゛(ぶち)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:aidzwc65ia4dhljvah7qgvao/bafkreie4erd3pkvm7fpftkv7b6cwa25w5xkr7ttjmy54pcqpmyfaptjmai",
-        "initials": "淵",
-        "avatarTone": "bg-indigo-900 text-white"
-      },
-      "text": "「あなただけの光」",
-      "createdAt": "2026-12-30T18:36:35+09:00",
-      "indexedAt": "2026-12-30T18:36:39+09:00",
-      "langs": [
-        "ja"
-      ],
-      "category": "エンタメ",
-      "sourceFeed": "Japanese Super Hot",
-      "labels": [],
-      "metrics": {
-        "likeCount": 529,
-        "repostCount": 138,
-        "replyCount": 0,
-        "quoteCount": 0
-      },
-      "media": {
-        "type": "image",
-        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:aidzwc65ia4dhljvah7qgvao/bafkreibcx2on6ebg7zgshilmyyp7a34i2brmkjtbnz6xxs3fq7yrtfzfka",
-        "alt": "添付画像",
-        "aspectRatio": "4/3"
-      }
-    },
-    {
-      "rank": 21,
-      "previousRank": 23,
+      "previousRank": 21,
       "uri": "at://did:plc:fhedn4igndqf327ydavvccwq/app.bsky.feed.post/3n5wrvom2yk2w",
       "cid": "bafyreicyxvibugsek4pekdkl4r4zjvdenlpqzjrximolwaimquxjpo6b2i",
       "url": "https://bsky.app/profile/opendeal310.bsky.social/post/3n5wrvom2yk2w",
@@ -785,9 +713,9 @@
         "porn"
       ],
       "metrics": {
-        "likeCount": 521,
-        "repostCount": 110,
-        "replyCount": 2,
+        "likeCount": 594,
+        "repostCount": 126,
+        "replyCount": 3,
         "quoteCount": 0
       },
       "media": {
@@ -798,44 +726,80 @@
       }
     },
     {
-      "rank": 22,
-      "previousRank": 20,
-      "uri": "at://did:plc:tso3s4y7fy6ecsjmckhwjdi6/app.bsky.feed.post/3n5ujytuds227",
-      "cid": "bafyreifnd7iz5g2apx7pjwliozi5zz3yxzfz3sqnhxvv7xgvivofgxruuq",
-      "url": "https://bsky.app/profile/zen-zen.bsky.social/post/3n5ujytuds227",
+      "rank": 20,
+      "previousRank": 18,
+      "uri": "at://did:plc:663ngipfpuf7n35ekg7x5kz5/app.bsky.feed.post/3n5vf3d77os24",
+      "cid": "bafyreiat7mcbfc3ehbexd2hm4ujfvbwkin6petj2xd5xt432cjdhuds3hy",
+      "url": "https://bsky.app/profile/15delicious.bsky.social/post/3n5vf3d77os24",
       "author": {
-        "did": "did:plc:tso3s4y7fy6ecsjmckhwjdi6",
-        "handle": "zen-zen.bsky.social",
-        "displayName": "zen🍵",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tso3s4y7fy6ecsjmckhwjdi6/bafkreibzb2cim74fknstb2miarzfvlviyqnlvts4np3i4jhjbob25u4er4",
-        "initials": "Z",
-        "avatarTone": "bg-indigo-900 text-white"
+        "did": "did:plc:663ngipfpuf7n35ekg7x5kz5",
+        "handle": "15delicious.bsky.social",
+        "displayName": "やす うらやか",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:663ngipfpuf7n35ekg7x5kz5/bafkreidvhjjbdyl44gs7d6usxljsvi6mnypgazwa2vnqou37vqu5uj7hfq",
+        "initials": "や",
+        "avatarTone": "bg-[#0B5FD9] text-white"
       },
-      "text": "自分用の北海道土産、お気に入り🐻🐟",
-      "createdAt": "2026-12-30T15:26:44+09:00",
-      "indexedAt": "2026-12-30T15:26:49+09:00",
+      "text": "（添付画像）",
+      "createdAt": "2026-12-30T23:31:18+09:00",
+      "indexedAt": "2026-12-30T23:31:29+09:00",
       "langs": [
         "ja"
       ],
-      "category": "写真",
+      "category": "エンタメ",
       "sourceFeed": "Discover (ja)",
       "labels": [],
       "metrics": {
-        "likeCount": 515,
-        "repostCount": 145,
-        "replyCount": 2,
-        "quoteCount": 3
+        "likeCount": 545,
+        "repostCount": 103,
+        "replyCount": 0,
+        "quoteCount": 0
       },
       "media": {
         "type": "image",
-        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tso3s4y7fy6ecsjmckhwjdi6/bafkreibiknvrc7neniq5zntmgjf6jh5is2rlpqsvxh6ggxezcmqez4gkte",
-        "alt": "北海道で買った、鮭が熊に襲いかかるキーホルダー",
+        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:663ngipfpuf7n35ekg7x5kz5/bafkreib7iufgvincvwz2rnyw5af2oigxpenxk7akcqkifxozkq3zobuy7i",
+        "alt": "添付画像",
         "aspectRatio": "4/3"
       }
     },
     {
-      "rank": 23,
-      "previousRank": 21,
+      "rank": 21,
+      "previousRank": 20,
+      "uri": "at://did:plc:aidzwc65ia4dhljvah7qgvao/app.bsky.feed.post/3n5uumdnq7c2f",
+      "cid": "bafyreicxljjmvybf2jyrmionbjdbcxvzt2hhwiecj7gkglp5wsc7srgwuy",
+      "url": "https://bsky.app/profile/qooo003.bsky.social/post/3n5uumdnq7c2f",
+      "author": {
+        "did": "did:plc:aidzwc65ia4dhljvah7qgvao",
+        "handle": "qooo003.bsky.social",
+        "displayName": "淵゛(ぶち)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:aidzwc65ia4dhljvah7qgvao/bafkreie4erd3pkvm7fpftkv7b6cwa25w5xkr7ttjmy54pcqpmyfaptjmai",
+        "initials": "淵",
+        "avatarTone": "bg-indigo-900 text-white"
+      },
+      "text": "「あなただけの光」",
+      "createdAt": "2026-12-30T18:36:35+09:00",
+      "indexedAt": "2026-12-30T18:36:39+09:00",
+      "langs": [
+        "ja"
+      ],
+      "category": "エンタメ",
+      "sourceFeed": "Japanese Super Hot",
+      "labels": [],
+      "metrics": {
+        "likeCount": 536,
+        "repostCount": 139,
+        "replyCount": 0,
+        "quoteCount": 0
+      },
+      "media": {
+        "type": "image",
+        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:aidzwc65ia4dhljvah7qgvao/bafkreibcx2on6ebg7zgshilmyyp7a34i2brmkjtbnz6xxs3fq7yrtfzfka",
+        "alt": "添付画像",
+        "aspectRatio": "4/3"
+      }
+    },
+    {
+      "rank": 22,
+      "previousRank": 23,
       "uri": "at://did:plc:5rceig24cz6hrpung5w5yihb/app.bsky.feed.post/3n5v654degs2f",
       "cid": "bafyreiev33wjzbhn7p3etl5g4aemeol4dwdpkzennw7ntzlv4nsinfjlq4",
       "url": "https://bsky.app/profile/sharkcat.bsky.social/post/3n5v654degs2f",
@@ -857,8 +821,8 @@
       "sourceFeed": "Discover (ja)",
       "labels": [],
       "metrics": {
-        "likeCount": 511,
-        "repostCount": 130,
+        "likeCount": 518,
+        "repostCount": 131,
         "replyCount": 2,
         "quoteCount": 0
       },
@@ -870,45 +834,8 @@
       }
     },
     {
-      "rank": 24,
-      "previousRank": 22,
-      "uri": "at://did:plc:c3hwwuxh2oyjbdyfmlh5knm6/app.bsky.feed.post/3n5uqzcf43k2z",
-      "cid": "bafyreihge7zbyylwffz5drvdrplrgvdf6cpypda2vax6tkiyysie6s2vrm",
-      "url": "https://bsky.app/profile/996beshi.bsky.social/post/3n5uqzcf43k2z",
-      "author": {
-        "did": "did:plc:c3hwwuxh2oyjbdyfmlh5knm6",
-        "handle": "996beshi.bsky.social",
-        "displayName": "996beshi.bsky.social",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:c3hwwuxh2oyjbdyfmlh5knm6/bafkreigzxlljnwgtrsfigqby7gbijz3cz4jop5snj2ujshn4g2hmblj6bi",
-        "initials": "9",
-        "avatarTone": "bg-amber-900 text-white"
-      },
-      "text": "（添付画像）",
-      "createdAt": "2026-12-30T17:32:15+09:00",
-      "indexedAt": "2026-12-30T17:32:24+09:00",
-      "langs": [
-        "ja"
-      ],
-      "category": "エンタメ",
-      "sourceFeed": "JP+Illust+Hot",
-      "labels": [],
-      "metrics": {
-        "likeCount": 503,
-        "repostCount": 152,
-        "replyCount": 1,
-        "quoteCount": 0
-      },
-      "media": {
-        "type": "image",
-        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:c3hwwuxh2oyjbdyfmlh5knm6/bafkreidjggs7bdyx6kh4pinp5j6qdh2t6n7sgu57rqzn3a73hlc2hrmgym",
-        "alt": "添付画像",
-        "aspectRatio": "4/3",
-        "imageCount": 4
-      }
-    },
-    {
-      "rank": 25,
-      "previousRank": 24,
+      "rank": 23,
+      "previousRank": 25,
       "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5w536srrc2p",
       "cid": "bafyreiaba33htuluj7nw67drryq42s2zgoxfseh7m3uxi4cea3a65z5vya",
       "url": "https://bsky.app/profile/jyagi.bsky.social/post/3n5w536srrc2p",
@@ -930,8 +857,8 @@
       "sourceFeed": "JPトレンド",
       "labels": [],
       "metrics": {
-        "likeCount": 498,
-        "repostCount": 143,
+        "likeCount": 510,
+        "repostCount": 146,
         "replyCount": 5,
         "quoteCount": 1
       },
@@ -943,7 +870,44 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 24,
+      "previousRank": 24,
+      "uri": "at://did:plc:c3hwwuxh2oyjbdyfmlh5knm6/app.bsky.feed.post/3n5uqzcf43k2z",
+      "cid": "bafyreihge7zbyylwffz5drvdrplrgvdf6cpypda2vax6tkiyysie6s2vrm",
+      "url": "https://bsky.app/profile/996beshi.bsky.social/post/3n5uqzcf43k2z",
+      "author": {
+        "did": "did:plc:c3hwwuxh2oyjbdyfmlh5knm6",
+        "handle": "996beshi.bsky.social",
+        "displayName": "996beshi.bsky.social",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:c3hwwuxh2oyjbdyfmlh5knm6/bafkreigzxlljnwgtrsfigqby7gbijz3cz4jop5snj2ujshn4g2hmblj6bi",
+        "initials": "9",
+        "avatarTone": "bg-amber-900 text-white"
+      },
+      "text": "（添付画像）",
+      "createdAt": "2026-12-30T17:32:15+09:00",
+      "indexedAt": "2026-12-30T17:32:24+09:00",
+      "langs": [
+        "ja"
+      ],
+      "category": "エンタメ",
+      "sourceFeed": "JP+Illust+Hot",
+      "labels": [],
+      "metrics": {
+        "likeCount": 509,
+        "repostCount": 154,
+        "replyCount": 1,
+        "quoteCount": 0
+      },
+      "media": {
+        "type": "image",
+        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:c3hwwuxh2oyjbdyfmlh5knm6/bafkreidjggs7bdyx6kh4pinp5j6qdh2t6n7sgu57rqzn3a73hlc2hrmgym",
+        "alt": "添付画像",
+        "aspectRatio": "4/3",
+        "imageCount": 4
+      }
+    },
+    {
+      "rank": 25,
       "previousRank": 26,
       "uri": "at://did:plc:u3atnrhka2v6ezs7i5fdefwb/app.bsky.feed.post/3n5velczhz22t",
       "cid": "bafyreid65fadyffxji5dc2aiigqot5uh3vbujzfhvinlltysyowjrfl4q4",
@@ -968,8 +932,8 @@
         "sexual-figurative"
       ],
       "metrics": {
-        "likeCount": 457,
-        "repostCount": 97,
+        "likeCount": 458,
+        "repostCount": 98,
         "replyCount": 2,
         "quoteCount": 1
       },
@@ -982,8 +946,8 @@
       }
     },
     {
-      "rank": 27,
-      "previousRank": 28,
+      "rank": 26,
+      "previousRank": 27,
       "uri": "at://did:plc:onhn5igcds4mxvxmvscffcap/app.bsky.feed.post/3n5w3lkfkqk2e",
       "cid": "bafyreigvr32hqmswdh3be3ygpxfv6oul3sh3dzb7t6omih4lme7pbgh324",
       "url": "https://bsky.app/profile/ub1mo.bsky.social/post/3n5w3lkfkqk2e",
@@ -1007,8 +971,8 @@
         "auto-sexual"
       ],
       "metrics": {
-        "likeCount": 418,
-        "repostCount": 86,
+        "likeCount": 435,
+        "repostCount": 89,
         "replyCount": 2,
         "quoteCount": 0
       },
@@ -1020,8 +984,8 @@
       }
     },
     {
-      "rank": 28,
-      "previousRank": 27,
+      "rank": 27,
+      "previousRank": 28,
       "uri": "at://did:plc:3hrejylupbwcxtysz3yjphj2/app.bsky.feed.post/3n5vdi3smgk24",
       "cid": "bafyreifauk3nbth66nznfwt6sccqchfp2rn5gs4zk57vazepxzkwszjkzu",
       "url": "https://bsky.app/profile/liet4649.bsky.social/post/3n5vdi3smgk24",
@@ -1043,7 +1007,7 @@
       "sourceFeed": "JP+Illust+Hot",
       "labels": [],
       "metrics": {
-        "likeCount": 417,
+        "likeCount": 418,
         "repostCount": 117,
         "replyCount": 3,
         "quoteCount": 0
@@ -1056,7 +1020,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 28,
       "previousRank": 29,
       "uri": "at://did:plc:j6ahpvp32xpl2cq5he5n5k5j/app.bsky.feed.post/3n5v5higxbk2w",
       "cid": "bafyreie5abshwj6yvtx4kco3vfqakgg7dal34eq4x3plf73cmlwghils7m",
@@ -1081,7 +1045,7 @@
         "porn"
       ],
       "metrics": {
-        "likeCount": 405,
+        "likeCount": 410,
         "repostCount": 8,
         "replyCount": 21,
         "quoteCount": 1
@@ -1094,7 +1058,7 @@
       }
     },
     {
-      "rank": 30,
+      "rank": 29,
       "previousRank": 30,
       "uri": "at://did:plc:hh22zfowdzzaca7jc3kvbkyo/app.bsky.feed.post/3n5vnnmhqlk2m",
       "cid": "bafyreicgyrssvlzzophetolc7wbw2vl4up2zqyeatvevs5wuxggu7nlr5e",
@@ -1117,7 +1081,7 @@
       "sourceFeed": "Japanese Super Hot",
       "labels": [],
       "metrics": {
-        "likeCount": 378,
+        "likeCount": 384,
         "repostCount": 136,
         "replyCount": 4,
         "quoteCount": 0
@@ -1125,6 +1089,42 @@
       "media": {
         "type": "image",
         "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:hh22zfowdzzaca7jc3kvbkyo/bafkreicagzuq7b2ql22xc4cycd3jb6avbnvyk5b5mgy575ymriqaxtiyrm",
+        "alt": "添付画像",
+        "aspectRatio": "4/3"
+      }
+    },
+    {
+      "rank": 30,
+      "previousRank": null,
+      "uri": "at://did:plc:s33oqa7ki72o3kuwpiolhy2m/app.bsky.feed.post/3n5v4zzonmk2i",
+      "cid": "bafyreigvaenk26kf22ofpc3nihkdrq2svp5qv7b36makofgft4ruf3atzy",
+      "url": "https://bsky.app/profile/hitorisha.bsky.social/post/3n5v4zzonmk2i",
+      "author": {
+        "did": "did:plc:s33oqa7ki72o3kuwpiolhy2m",
+        "handle": "hitorisha.bsky.social",
+        "displayName": "水餃子のカンパネラ",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:s33oqa7ki72o3kuwpiolhy2m/bafkreifzgvbumgzl4fhz3m72pwdh7c7lqjkebje3bebuyy4jbyewcmvioa",
+        "initials": "水",
+        "avatarTone": "bg-slate-800 text-white"
+      },
+      "text": "超イカ耳ちゃん",
+      "createdAt": "2026-12-30T21:07:25+09:00",
+      "indexedAt": "2026-12-30T21:07:27+09:00",
+      "langs": [
+        "ja"
+      ],
+      "category": "写真",
+      "sourceFeed": "Discover (ja)",
+      "labels": [],
+      "metrics": {
+        "likeCount": 382,
+        "repostCount": 103,
+        "replyCount": 0,
+        "quoteCount": 0
+      },
+      "media": {
+        "type": "image",
+        "url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:s33oqa7ki72o3kuwpiolhy2m/bafkreih6mv2nhc5ksc4phisi47ajbbj5lnahdlugfllv5wirlku3zzdxtq",
         "alt": "添付画像",
         "aspectRatio": "4/3"
       }
