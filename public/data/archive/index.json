@@ -1,8 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "label": "2027年1月1日",
+    "path": "data/ranking.json",
+    "postCount": 30,
+    "totalLikes": 28072,
+    "totalReposts": 7965,
+    "topLikes": 3877,
+    "topPostExcerpt": "（添付画像）",
+    "topAuthorHandle": "hncl.bsky.social"
+  },
+  {
     "date": "2026-12-31",
     "label": "2026年12月31日",
-    "path": "data/ranking.json",
+    "path": "data/archive/2026-12-31.json",
     "postCount": 30,
     "totalLikes": 23241,
     "totalReposts": 5561,
