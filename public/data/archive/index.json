@@ -1,8 +1,19 @@
 [
   {
+    "date": "2027-01-02",
+    "label": "2027年1月2日",
+    "path": "data/ranking.json",
+    "postCount": 30,
+    "totalLikes": 29773,
+    "totalReposts": 8794,
+    "topLikes": 2486,
+    "topPostExcerpt": "（添付画像）",
+    "topAuthorHandle": "abetsukasa.bsky.social"
+  },
+  {
     "date": "2027-01-01",
     "label": "2027年1月1日",
-    "path": "data/ranking.json",
+    "path": "data/archive/2027-01-01.json",
     "postCount": 30,
     "totalLikes": 28072,
     "totalReposts": 7965,
